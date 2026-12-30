@@ -48,7 +48,7 @@ Defina uma medida do erro, calcule para que lado ela diminui e dê um passo. É 
 
 ### 3. A decisão não é do modelo, é do custo
 
-Com 30% de chance de defeito, paro a máquina? Depende. Se parar custa 1.000 reais e a quebra custa 9 000, vale parar sempre que a chance superar
+Com 30% de chance de defeito, paro a máquina? Depende. Se parar custa 1.000 reais e a quebra custa 9.000, vale parar sempre que a chance superar
 
 ```math
 p^{*} = \frac{1000}{1000 + 9000} = 10\%
