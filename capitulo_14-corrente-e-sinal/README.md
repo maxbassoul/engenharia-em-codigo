@@ -33,13 +33,13 @@ Este capítulo percorre as duas margens: a **corrente**, que entrega energia, e 
 
 ### 1. Nada se perde no caminho
 
-Em um cruzamento, os carros que chegam são os que saem. Gustav Kirchhoff disse o mesmo das cargas, em 1845:
+Em um cruzamento, os carros que chegam são os que saem. Gustav Kirchhoff disse o mesmo das cargas, em 1845. É a **lei dos nós**, ou primeira lei de Kirchhoff:
 
 ```math
 \text{correntes que entram no nó} = \text{correntes que saem}
 ```
 
-Escreva essa frase para cada junção, use a lei de Ohm ($`V = R\,I`$) em cada ligação, e o circuito inteiro vira um sistema de equações. É a mesma estrutura do capítulo 12: tensões no lugar de deslocamentos, correntes no lugar de forças. Quem aprendeu uma, ganhou a outra.
+Escreva essa frase para cada junção, use a lei de Ohm ($`V = R\,I`$) em cada ligação, e o circuito inteiro vira um sistema de equações, a **análise nodal**. É a mesma estrutura do capítulo 12: tensões no lugar de deslocamentos, correntes no lugar de forças. Quem aprendeu uma, ganhou a outra.
 
 ### 2. Encher um balde que resiste
 
@@ -53,7 +53,7 @@ Com 10 000 ohms e 100 microfarads, $`\tau = 1`$ s. Depois de um $`\tau`$, a carg
 
 ### 3. A corrente que passeia
 
-Motores precisam criar um campo magnético, que se forma e se desfaz a cada ciclo. A energia desse campo vai e volta, sem trabalhar, mas ocupa os cabos. Três potências descrevem a situação e formam um triângulo retângulo:
+Motores precisam criar um campo magnético, que se forma e se desfaz a cada ciclo. A energia desse campo vai e volta, sem trabalhar, mas ocupa os cabos. Três potências descrevem a situação e formam um triângulo retângulo, o **triângulo das potências**:
 
 ```math
 (\text{aparente})^2 = (\text{ativa})^2 + (\text{reativa})^2
@@ -69,11 +69,11 @@ Um capacitor em uma linha de sinal funciona como a inércia de uma porta pesada:
 f_c = \frac{1}{2\pi\,R\,C}
 ```
 
-Com 10 000 ohms e 1,6 nanofarad, o corte fica perto de 10 000 Hz. Para comparar grandezas muito diferentes, usa-se o **decibel**, uma escala que conta multiplicações: cada divisão da amplitude por 10 subtrai 20 dB. O ouvido humano também percebe por multiplicações.
+Com 10 000 ohms e 1,6 nanofarad, o corte fica perto de 10 000 Hz. Para comparar grandezas muito diferentes, usa-se o **decibel**, uma escala que conta multiplicações: cada divisão da amplitude por 10 subtrai 20 dB. São 20, e não 10, porque a potência cresce com o quadrado da tensão. O ouvido humano também percebe por multiplicações.
 
 ### 5. Alisar a tomada
 
-Um carregador dobra a parte negativa da onda para cima e usa um capacitor para preencher os vales. Quanto sobra de ondulação?
+Um carregador dobra a parte negativa da onda para cima com quatro diodos, a **ponte retificadora**, e usa um capacitor para preencher os vales. Quanto sobra de **ondulação** (em inglês, *ripple*)?
 
 ```math
 \Delta V \approx \frac{I}{2\,f\,C}

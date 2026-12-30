@@ -34,11 +34,13 @@ Calor, água e corrente elétrica têm algo em comum: algo **flui** porque exist
 
 ### 1. Aquecer custa energia, e a água cobra caro
 
+A energia para aquecer sai da **equação do calor sensível**:
+
 ```math
 Q = m\,c\,\Delta T
 ```
 
-Massa, vezes a "teimosia" do material, vezes a mudança de temperatura. Por que o chuveiro elétrico é tão potente? Ele aquece uns 6 litros por minuto, ou 0,1 kg por segundo. Para subir 15 °C:
+Massa, vezes a "teimosia" do material, vezes a mudança de temperatura. Para ferver, a temperatura não muda, e vale a **equação do calor latente**, $`Q = m\,L`$, em que $`L`$ é a energia para transformar 1 kg de líquido em vapor. Por que o chuveiro elétrico é tão potente? Ele aquece uns 6 litros por minuto, ou 0,1 kg por segundo. Para subir 15 °C:
 
 ```math
 0{,}1 \times 4186 \times 15 \approx 6\,300\ \text{W}
@@ -48,7 +50,7 @@ O chuveiro só tem alguns segundos para fazer o serviço. Daí a potência. A te
 
 ### 2. Paredes são resistores
 
-Calor atravessando camadas segue a mesma lógica da corrente atravessando resistores. O desnível é a diferença de temperatura, e as resistências **se somam**:
+Calor atravessando camadas segue a mesma lógica da corrente atravessando resistores. O desnível é a diferença de temperatura, e as resistências **se somam**. É a **lei de Fourier da condução de calor**:
 
 ```math
 \text{calor por segundo} = \frac{\text{área} \times \Delta T}{R_1 + R_2 + R_3 + \dots}, \qquad R = \frac{\text{espessura}}{\text{condutividade}}
@@ -58,7 +60,7 @@ Uma parede de 20 m², com 15 cm de tijolo e 10 °C de diferença, deixa passar c
 
 ### 3. Nenhuma máquina térmica aproveita tudo
 
-Um motor recebe calor de uma fonte quente, transforma parte em trabalho e entrega o resto a uma fonte fria. O resto é obrigatório. Sadi Carnot encontrou, em 1824, o teto:
+Um motor recebe calor de uma fonte quente, transforma parte em trabalho e entrega o resto a uma fonte fria. O resto é obrigatório. Sadi Carnot encontrou, em 1824, o teto, o **rendimento máximo de Carnot**, hoje ligado à segunda lei da termodinâmica:
 
 ```math
 \eta_{\max} = 1 - \frac{T_{\text{fria}}}{T_{\text{quente}}} \quad (\text{em kelvin})
@@ -72,21 +74,21 @@ Imagine duas filas trocando calor. Se andam no mesmo sentido, a diferença de te
 
 ### 5. A bomba propõe, o tubo dispõe
 
-A bomba oferece menos altura conforme a vazão cresce. O tubo exige mais, por causa do atrito. As curvas se cruzam em um ponto, e **é ali que o sistema opera**. Trocar a bomba sem olhar o tubo costuma decepcionar. Um dado útil: quando o atrito domina, a potência varia aproximadamente com o cubo da rotação. Reduzir a velocidade para 80% derruba a potência para $`0{,}8^3 \approx 51\%`$. É daí que vem a economia dos inversores de frequência.
+A bomba oferece menos altura conforme a vazão cresce, e essa oferta é a **curva característica da bomba**. O tubo exige mais, por causa do atrito, e essa exigência é a **curva do sistema**. As duas se cruzam no **ponto de operação**, e **é ali que o sistema trabalha**. Trocar a bomba sem olhar o tubo costuma decepcionar. Um dado útil: quando o atrito domina, a potência varia aproximadamente com o cubo da rotação. Reduzir a velocidade para 80% derruba a potência para $`0{,}8^3 \approx 51\%`$. É daí que vem a economia dos inversores de frequência.
 
 ### 6. O trem de água
 
-Água em movimento em um tubo longo é um trem. Fechar a válvula de repente é frear a locomotiva: os vagões de trás se comprimem, um após o outro, e uma onda de pressão percorre a linha.
+Água em movimento em um tubo longo é um trem. Fechar a válvula de repente é frear a locomotiva: os vagões de trás se comprimem, um após o outro, e uma onda de pressão percorre a linha. É o **golpe de aríete**, e a **equação de Joukowsky** dá o seu tamanho:
 
 ```math
 \Delta p = \rho\,a\,\Delta v
 ```
 
-Com $`a = 1200`$ m/s (a velocidade da onda) e a água a 1 m/s, a sobrepressão é de 12 bar, o equivalente a uma coluna de 120 metros de água. Fechar devagar dá tempo para a onda ir, voltar e aliviar.
+Com $`a = 1200`$ m/s (a velocidade da onda) e a água a 1 m/s, a sobrepressão é de 12 bar, o equivalente a uma coluna de 120 metros de água. Fechar devagar dá tempo para a onda ir, voltar e aliviar. Quando a onda volta como alívio, a pressão pode cair tanto que a água forma bolhas de vapor, que depois implodem: é a **cavitação**.
 
 ## Por que tudo parte de um balanço
 
-Energia não se cria nem se destrói, e a massa de água também não. Portanto, em qualquer pedaço do sistema, o que entra menos o que sai é igual ao que se acumula. É a mesma frase do capítulo 1. Dominar esse balanço dispensa decorar dezenas de fórmulas, porque quase todas são casos particulares dele.
+Energia não se cria nem se destrói, e a massa de água também não. Por isso, em qualquer pedaço do sistema, o que entra menos o que sai é igual ao que se acumula. É a mesma frase do capítulo 1. Dominar esse balanço dispensa decorar dezenas de fórmulas, porque quase todas são casos particulares dele.
 
 ## Onde isso se usa na prática
 

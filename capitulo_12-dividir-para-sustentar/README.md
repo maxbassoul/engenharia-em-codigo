@@ -36,7 +36,7 @@ Força e tensão são confundidas o tempo todo. Uma pessoa de salto fino marca o
 
 ### 1. Tudo é mola
 
-Robert Hooke resumiu em 1678: a deformação é proporcional à força. Para uma mola, $`F = k\,u`$. Uma barra de aço também é uma mola, muito dura, com
+Robert Hooke resumiu em 1678: a deformação é proporcional à força. Para uma mola, $`F = k\,u`$. É a **lei de Hooke**. Uma barra de aço também é uma mola, muito dura, com esta **rigidez axial**, isto é, no sentido do comprimento:
 
 ```math
 k = \frac{E\,A}{L}
@@ -56,7 +56,7 @@ Com 60 N, o par em série cede 50 cm, e o par em paralelo, 12 cm.
 
 ### 3. A tabela que organiza a estrutura
 
-Com duas molas, a conta cabe no papel. Com vinte mil, é preciso organização. Para cada pedaço escreve-se uma pequena tabela que diz como a força em cada ponta depende do deslocamento das duas pontas. Depois, somam-se as tabelas nos lugares certos, e surge
+Com duas molas, a conta cabe no papel. Com vinte mil, é preciso organização. Para cada pedaço escreve-se uma pequena tabela que diz como a força em cada ponta depende do deslocamento das duas pontas. Cada tabela é uma **matriz de rigidez**, e cada deslocamento possível de um ponto é um **grau de liberdade**. Depois, somam-se as tabelas nos lugares certos, e surge a **equação de equilíbrio**:
 
 ```math
 \mathbf{K}\,\mathbf{u} = \mathbf{F}
@@ -66,17 +66,17 @@ Com duas molas, a conta cabe no papel. Com vinte mil, é preciso organização. 
 
 ### 4. O ritmo próprio
 
-Empurrar uma criança no balanço exige pouca força, desde que no momento certo. Toda estrutura tem um ritmo natural, determinado por rigidez e massa:
+Empurrar uma criança no balanço exige pouca força, desde que no momento certo. Toda estrutura tem um ritmo natural, a **frequência natural**, determinada por rigidez e massa:
 
 ```math
 f = \frac{1}{2\pi}\sqrt{\frac{k}{m}}
 ```
 
-Mais rígida, mais rápida. Mais pesada, mais lenta. Com $`k = 800`$ N/m e $`m = 2`$ kg, o ritmo é de 3,2 oscilações por segundo. Se o empurrão vier a 90% desse ritmo, sem amortecimento, o balanço cresce mais de 5 vezes. Em 100%, o único limite é o amortecimento. Projetar é manter os dois ritmos afastados ou aumentar a capacidade de dissipar energia.
+Mais rígida, mais rápida. Mais pesada, mais lenta. Com $`k = 800`$ N/m e $`m = 2`$ kg, o ritmo é de 3,2 oscilações por segundo. Se o empurrão vier a 90% desse ritmo, sem amortecimento, o balanço cresce mais de 5 vezes. Em 100%, o único limite é o amortecimento. Quem balança de vários modos tem vários ritmos, e eles saem de uma conta que a matemática chama de problema de **autovalores**. Projetar é manter os dois ritmos afastados ou aumentar a capacidade de dissipar energia.
 
 ### 5. Por que o papel rasga no picote
 
-Imagine as linhas de força como faixas de trânsito em uma avenida. Um furo é uma obra no meio da pista: os carros se apertam ao lado dela. Em uma chapa larga, com um pequeno furo redondo, a tensão na borda chega a **3 vezes** a tensão distante, seja qual for o tamanho do furo, desde que pequeno em relação à chapa. Cantos vivos são ainda piores. Nos anos 1950, os jatos Comet se romperam por fadiga iniciada em aberturas da fuselagem, e o projeto de aviões mudou.
+Imagine as linhas de força como faixas de trânsito em uma avenida. Um furo é uma obra no meio da pista: os carros se apertam ao lado dela. Em uma chapa larga, com um pequeno furo redondo, a tensão na borda chega a **3 vezes** a tensão distante, resultado conhecido como **solução de Kirsch**, seja qual for o tamanho do furo, desde que pequeno em relação à chapa. Cantos vivos são ainda piores. Nos anos 1950, os jatos Comet se romperam por fadiga iniciada em aberturas da fuselagem, e o projeto de aviões mudou.
 
 ## Por que dividir funciona
 

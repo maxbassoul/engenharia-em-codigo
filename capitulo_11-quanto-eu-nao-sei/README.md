@@ -35,6 +35,8 @@ Exatidão e precisão se separam bem em um alvo: tiros agrupados no canto são p
 
 ### 1. O que ganho ao repetir
 
+O **erro-padrão da média** diz quanto a repetição ajuda:
+
 ```math
 \text{erro-padrão} = \frac{s}{\sqrt{n}}
 ```
@@ -43,7 +45,7 @@ A raiz é uma má notícia para o orçamento: para reduzir a dúvida **pela meta
 
 ### 2. O intervalo de confiança
 
-Mediu-se uma peça cinco vezes: 10,1; 9,9; 10,0; 10,2; 9,8 mm. A média é 10,0, o desvio-padrão é 0,158 e o erro-padrão é 0,071. Com poucas medidas, o próprio desvio é mal conhecido, e a distribuição de Student compensa com um multiplicador maior, 2,78 neste caso:
+Mediu-se uma peça cinco vezes: 10,1; 9,9; 10,0; 10,2; 9,8 mm. A média é 10,0, o desvio-padrão é 0,158 e o erro-padrão é 0,071. Com poucas medidas, o próprio desvio é mal conhecido, e a distribuição de Student compensa com um multiplicador maior, 2,78 neste caso. Ele depende dos **graus de liberdade**, que são as medidas menos 1, aqui 4. O resultado é o **intervalo de confiança com a distribuição t de Student**:
 
 ```math
 10{,}0 \pm 2{,}78 \times 0{,}071 = 10{,}0 \pm 0{,}2 \ \text{mm}
@@ -53,7 +55,7 @@ O que significam os 95%? Que, repetindo o procedimento muitas vezes, cerca de 95
 
 ### 3. Dúvidas se combinam em triângulo
 
-Duas peças encaixadas têm tolerâncias de 3 e 4 centésimos. No pior caso, o conjunto varia 7. Mas é raro que ambas errem ao máximo e para o mesmo lado. Quando os erros são independentes, eles se combinam como os lados de um triângulo retângulo:
+Duas peças encaixadas têm tolerâncias de 3 e 4 centésimos. No pior caso, o conjunto varia 7. Mas é raro que ambas errem ao máximo e para o mesmo lado. Quando os erros são independentes, eles se combinam como os lados de um triângulo retângulo. É a **soma quadrática de tolerâncias**, ou RSS (do inglês *root sum of squares*, raiz da soma dos quadrados):
 
 ```math
 T = \sqrt{3^{2} + 4^{2}} = 5
@@ -63,7 +65,7 @@ Uma consequência prática: a maior parcela domina. Se as dúvidas são 10 e 1, 
 
 ### 4. Expoentes ampliam a dúvida
 
-O volume de um cubo é $`L^3`$. Um erro de 2% no lado vira aproximadamente $`3 \times 2\% = 6\%`$ no volume. A regra geral é multiplicar o erro relativo pelo expoente. Descubra qual medida entra com o maior expoente e capriche nela.
+O volume de um cubo é $`L^3`$. Um erro de 2% no lado vira aproximadamente $`3 \times 2\% = 6\%`$ no volume. A regra geral, parte da **lei de propagação de incertezas**, é multiplicar o erro relativo pelo expoente. Descubra qual medida entra com o maior expoente e capriche nela.
 
 ### 5. Sortear em vez de deduzir
 

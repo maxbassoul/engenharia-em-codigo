@@ -34,13 +34,13 @@ No fim do século XVIII, James Watt adaptou às máquinas a vapor um dispositivo
 
 ### 1. Reagir ao presente: a parte proporcional
 
-A regra mais natural é que a correção seja proporcional ao erro:
+A regra mais natural é que a correção seja proporcional ao erro. É a **lei de controle proporcional**:
 
 ```math
 \text{ação} = K_p \times \text{erro}
 ```
 
-Há um problema escondido. Um aquário precisa ficar em 26 °C, em uma sala a 20 °C. Para compensar o calor perdido, o aquecedor tem de permanecer ligado. Mas, se o erro fosse zero, a ação seria zero e o aquário esfriaria. Então o sistema estaciona **antes** do alvo, com um erro que mantém o aquecedor trabalhando:
+Há um problema escondido. Um aquário precisa ficar em 26 °C, em uma sala a 20 °C. Para compensar o calor perdido, o aquecedor tem de permanecer ligado. Mas, se o erro fosse zero, a ação seria zero e o aquário esfriaria. Então o sistema estaciona **antes** do alvo, com um erro que mantém o aquecedor trabalhando, o **erro em regime permanente** (em inglês, *offset*):
 
 ```math
 \text{erro que sobra} = \frac{\text{diferença total}}{1 + \text{ganho da malha}}
@@ -56,7 +56,7 @@ O risco: se o aquecedor já está no máximo, a soma continua crescendo inutilme
 
 ### 3. Antecipar o futuro: a parte derivativa
 
-Se o erro está caindo rápido, é hora de aliviar antes de chegar, como quem freia ao se aproximar do semáforo. A derivada mede essa rapidez. Ela é útil e nervosa: amplifica o ruído do sensor, e por isso costuma vir acompanhada de um filtro.
+Se o erro está caindo rápido, é hora de aliviar antes de chegar, como quem freia ao se aproximar do semáforo. A derivada mede essa rapidez. Ela é útil e nervosa: amplifica o ruído do sensor, e por isso costuma vir acompanhada de um filtro. Também dá um tranco quando alguém muda o alvo de repente, o **pico derivativo**. Para evitá-lo, os controladores derivam a medida, e não o erro.
 
 Juntas, as três formam o **PID**:
 
@@ -66,11 +66,11 @@ u = \underbrace{K_p\,e}_{\text{presente}} + \underbrace{K_i \int e\,dt}_{\text{p
 
 ### 4. O inimigo é o atraso
 
-No chuveiro com encanamento longo, você gira, não sente nada, gira mais, e então vem a água fervendo. A água errada já estava no caminho. Quanto maior o atraso em relação ao tempo de resposta do processo, **mais paciente** o controlador precisa ser. Essa única frase resume boa parte das receitas de sintonia.
+No chuveiro com encanamento longo, você gira, não sente nada, gira mais, e então vem a água fervendo. A água errada já estava no caminho. Quanto maior o atraso em relação ao tempo de resposta do processo, **mais paciente** o controlador precisa ser. Essa única frase resume boa parte das receitas de sintonia, como as **regras SIMC**, usadas no notebook.
 
 ### 5. Controlar o que quer cair, e planejar adiante
 
-Alguns sistemas são instáveis: uma vassoura na palma da mão cai se nada for feito. Mantê-la em pé exige olhar várias grandezas ao mesmo tempo (posição, velocidade, inclinação e giro) e dar um peso a cada uma. Já o **controle preditivo** age como um enxadrista: simula as próximas horas, escolhe a melhor sequência, faz só o primeiro lance e replaneja quando chega informação nova.
+Alguns sistemas são instáveis: uma vassoura na palma da mão cai se nada for feito. Mantê-la em pé exige olhar várias grandezas ao mesmo tempo (posição, velocidade, inclinação e giro) e dar um peso a cada uma, o que se chama **realimentação de estados**. Já o **controle preditivo** age como um enxadrista: simula as próximas horas, escolhe a melhor sequência, faz só o primeiro lance e replaneja quando chega informação nova.
 
 ## Por que a realimentação é tão poderosa
 
