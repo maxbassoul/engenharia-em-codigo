@@ -33,7 +33,7 @@ Meio século depois, a questão é outra: não basta que cada máquina funcione,
 
 ### 1. O mundo em fotografias
 
-O CLP não enxerga continuamente. Ele fotografa as entradas, decide com base na foto e age. Se um evento dura menos que o intervalo entre fotos, pode passar despercebido:
+O CLP não enxerga continuamente. Ele fotografa as entradas, decide com base na foto e age. Se um evento dura menos que o intervalo entre fotos, pode passar despercebido. É a **probabilidade de detecção do pulso**:
 
 ```math
 P(\text{perceber}) = \frac{\text{duração do evento}}{\text{tempo de varredura}}
@@ -43,11 +43,11 @@ Vale quando o evento é mais curto que a varredura. Se for mais longo, é perceb
 
 ### 2. Estar em um lugar de cada vez
 
-Uma catraca de metrô está **bloqueada** ou **liberada**. O bilhete válido a leva de um estado ao outro, e a passagem da pessoa a traz de volta. Desenhar estados e transições evita o emaranhado de condições que ninguém entende seis meses depois. Também força a pergunta mais útil do projeto: **o que acontece se o esperado não acontecer?** Daí surgem o tempo-limite e o estado de falha.
+Uma catraca de metrô está **bloqueada** ou **liberada**. O bilhete válido a leva de um estado ao outro, e a passagem da pessoa a traz de volta. Desenhar estados e transições evita o emaranhado de condições que ninguém entende seis meses depois. Também força a pergunta mais útil do projeto: **o que acontece se o esperado não acontecer?** Daí surgem o estado de falha e o tempo-limite, contado por um **cão de guarda** (em inglês, *watchdog*), que avisa quando um passo demora demais.
 
 ### 3. O telefone sem fio com conferência
 
-Em um ambiente cheio de motores, um bit pode inverter no caminho. A defesa mais simples é a **paridade**: acrescente um bit para que o total de uns seja sempre par. Se chegar ímpar, houve erro. Dois erros, porém, se compensam. O CRC, usado no Modbus, trata a mensagem como um número enorme e envia o resto de uma divisão. Com 16 bits, a chance de um defeito aleatório qualquer passar é de aproximadamente
+Em um ambiente cheio de motores, um bit pode inverter no caminho. A defesa mais simples é a **paridade**: acrescente um bit para que o total de uns seja sempre par. Se chegar ímpar, houve erro. Dois erros, porém, se compensam. O CRC, usado no Modbus, trata a mensagem como um número enorme e envia o resto de uma divisão. Nela, a subtração é trocada pelo **XOR**, o "ou exclusivo": bits iguais dão 0, e diferentes dão 1. Com 16 bits, a chance de um defeito aleatório qualquer passar é de aproximadamente
 
 ```math
 \frac{1}{2^{16}} = \frac{1}{65\,536}
@@ -57,9 +57,11 @@ Atenção a uma diferença essencial: o CRC detecta **acidentes**, não **ataque
 
 ### 4. Falar só quando há novidade
 
-Um sensor que transmite a cada segundo repete a mesma coisa quase o dia todo. Com a **banda morta**, ele só avisa se o valor mudou mais que certo limite. A rede alivia, e o preço é um erro máximo igual à banda. Acrescenta-se um aviso periódico de "estou vivo", porque o silêncio pode significar tanto "nada mudou" quanto "eu quebrei".
+Um sensor que transmite a cada segundo repete a mesma coisa quase o dia todo. Com a **banda morta**, ele só avisa se o valor mudou mais que certo limite. A rede alivia, e o preço é um erro máximo igual à banda. Acrescenta-se um aviso periódico de "estou vivo" (em inglês, *heartbeat*, batimento do coração), porque o silêncio pode significar tanto "nada mudou" quanto "eu quebrei".
 
 ### 5. Três perdas que se multiplicam
+
+OEE vem do inglês *overall equipment effectiveness*, a eficácia global do equipamento:
 
 ```math
 OEE = \text{disponibilidade} \times \text{desempenho} \times \text{qualidade}
@@ -69,7 +71,7 @@ Uma máquina com 90%, 95% e 99% parece ótima em cada item e entrega **84,6%**. 
 
 ## Por que a tela do operador é assunto de engenharia
 
-Um alarme que toca a toda hora ensina as pessoas a ignorá-lo. Depois, no dia em que importa, ninguém olha. A histerese do capítulo 3 reaparece aqui: o alarme dispara em um limite e só rearma bem abaixo dele. Boas telas são discretas quando tudo vai bem e reservam a cor forte para o que exige ação. Considerar a atenção humana como recurso limitado é projeto, e não enfeite.
+Um alarme que toca a toda hora ensina as pessoas a ignorá-lo. Depois, no dia em que importa, ninguém olha. A **histerese** do capítulo 3 reaparece aqui: o alarme dispara em um limite e só rearma, isto é, fica pronto para tocar de novo, bem abaixo dele. Boas telas são discretas quando tudo vai bem e reservam a cor forte para o que exige ação. Considerar a atenção humana como recurso limitado é projeto, e não enfeite.
 
 ## Onde isso se usa na prática
 

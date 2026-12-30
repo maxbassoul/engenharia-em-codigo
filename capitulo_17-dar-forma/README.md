@@ -34,7 +34,7 @@ As letras que você lê agora são desenhadas com curvas dessa família. A geome
 
 ### 1. Girar é misturar coordenadas
 
-Gire o ponto (3, 1) em 90° no sentido anti-horário. Ele vai para (−1, 3): o que era horizontal virou vertical, e o vertical virou horizontal, com sinal trocado. Para um ângulo qualquer,
+Gire o ponto (3, 1) em 90° no sentido anti-horário. Ele vai para (−1, 3): o que era horizontal virou vertical, e o vertical virou horizontal, com sinal trocado. Para um ângulo qualquer, valem as **equações de rotação no plano**:
 
 ```math
 x' = x\cos\theta - y\mathrm{sen}\,\theta, \qquad y' = x\mathrm{sen}\,\theta + y\cos\theta
@@ -46,7 +46,7 @@ E a ordem importa. Dê um passo à frente e vire à direita. Depois volte e faç
 
 ### 2. Curvas feitas de médias
 
-Tome quatro pontos: (0,0), (0,4), (4,4) e (4,0). Ligue-os, marque o meio de cada segmento, ligue os meios, repita até sobrar um ponto. Você calculou o meio da curva de Bézier usando **apenas médias**:
+Tome quatro pontos: (0,0), (0,4), (4,4) e (4,0). Ligue-os, marque o meio de cada segmento, ligue os meios, repita até sobrar um ponto. Esse é o **algoritmo de De Casteljau**, e cada passo é uma **interpolação linear**. Você calculou o meio da curva de Bézier usando **apenas médias**:
 
 ```math
 P_{\text{meio}} = \frac{P_0 + 3P_1 + 3P_2 + P_3}{8} = (2,\ 3)
@@ -58,11 +58,11 @@ Os pesos 1, 3, 3, 1 são uma linha do triângulo de Pascal. Como a soma deles di
 
 Por que triângulos? Porque três pontos sempre estão em um mesmo plano. Quatro podem não estar, como descobre quem senta em uma cadeira bamba. Qualquer superfície pode ser aproximada por triângulos, e o erro cai depressa. Um polígono de 6 lados inscrito em um círculo perde 17,3% da área. Com 12 lados, perde 4,5%. Com 24, 1,1%. Dobrar os lados divide o erro por cerca de 4.
 
-Para o volume, liga-se cada triângulo à origem, formando uma pirâmide, e somam-se os volumes com sinal. As partes que ficam fora do corpo entram uma vez como positivas e outra como negativas, e se cancelam.
+Para o volume, liga-se cada triângulo à origem, formando uma pirâmide de quatro faces, um **tetraedro**, e somam-se os volumes com sinal. As partes que ficam fora do corpo entram uma vez como positivas e outra como negativas, e se cancelam.
 
 ### 4. Contar para saber se há furo
 
-Leonhard Euler observou que, em um sólido sem furos, vértices menos arestas mais faces dá sempre 2. No cubo: $`8 - 12 + 6 = 2`$. Com $`g`$ furos de lado a lado,
+Leonhard Euler observou que, em um sólido sem furos, vértices menos arestas mais faces dá sempre 2. No cubo: $`8 - 12 + 6 = 2`$. Com $`g`$ furos de lado a lado, número que se chama **gênero**, vale a **fórmula de Euler-Poincaré**:
 
 ```math
 V - A + F = 2 - 2g
@@ -72,11 +72,11 @@ Uma rosca dá zero. É notável: contando peças, sem ver a figura, o computador
 
 ### 5. O morro que tapa o buraco
 
-Para que a terra retirada seja igual à colocada, a altura do platô deve ser a **média** das alturas. A média é justamente o valor em que as sobras compensam as faltas. Quem erra a cota paga por caminhões. Convém lembrar que terra solta ocupa mais espaço que terra compactada, o chamado empolamento.
+Para que a terra retirada seja igual à colocada, a altura do platô deve ser a **média** das alturas, a **cota de equilíbrio**. A média é justamente o valor em que as sobras compensam as faltas. Quem erra a cota paga por caminhões. Convém lembrar que terra solta ocupa mais espaço que terra compactada, o chamado empolamento.
 
 ### 6. O vento que aperta e que puxa
 
-Onde o ar acelera, a pressão cai. A pressão de referência do vento é
+Onde o ar acelera, a pressão cai, como diz a **equação de Bernoulli**. A pressão de referência do vento, chamada de **pressão dinâmica**, é
 
 ```math
 q = \tfrac{1}{2}\,\rho\,v^{2}

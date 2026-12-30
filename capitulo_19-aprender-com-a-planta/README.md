@@ -28,13 +28,13 @@ Aprendizado de máquina é a tentativa de fazer o mesmo com números: em vez de 
 | **Sobreajuste** | Decorar os exemplos e fracassar nos novos |
 | **Vazamento** | Informação da prova que escapa para o treino |
 | **Falso positivo e falso negativo** | Alarme à toa e defeito não percebido |
-| **Vida útil restante** | Estimativa do tempo até a falha |
+| **Vida útil remanescente** | Estimativa do tempo até a falha (em inglês, *remaining useful life*, ou RUL) |
 
 ## As ideias por trás das fórmulas
 
 ### 1. De uma nota a uma chance
 
-O modelo soma pontos: tanto pela vibração, tanto pelo calor. A soma pode ser qualquer número. Para virar probabilidade, passa pela **função logística**, que espreme tudo entre 0 e 1:
+O modelo soma pontos: tanto pela vibração, tanto pelo calor. A soma pode ser qualquer número. Para virar probabilidade, passa pela **função logística**, ou **sigmoide**, que espreme tudo entre 0 e 1:
 
 ```math
 p = \frac{1}{1 + e^{-z}}
@@ -44,11 +44,11 @@ Nota 0 vira 50%. Nota 2 vira 88%. Nota −2 vira 12%. A curva é íngreme no mei
 
 ### 2. Aprender é descer a montanha dos erros
 
-Defina uma medida do erro, calcule para que lado ela diminui e dê um passo. É a descida pelo gradiente, do capítulo 10. Em uma rede neural, a mesma ideia se aplica a milhares de coeficientes, e a **retropropagação** distribui a culpa: começa no erro da saída e caminha para trás, perguntando a cada peso "quanto você contribuiu para isso?". O nome assusta. A ferramenta é a regra da cadeia do cálculo.
+Defina uma medida do erro, calcule para que lado ela diminui e dê um passo. É a descida pelo gradiente, do capítulo 10, e o tamanho do passo se chama **taxa de aprendizado**. Em uma rede neural, a mesma ideia se aplica a milhares de coeficientes, e a **retropropagação** distribui a culpa: começa no erro da saída e caminha para trás, perguntando a cada peso "quanto você contribuiu para isso?". O nome assusta. A ferramenta é a regra da cadeia do cálculo.
 
 ### 3. A decisão não é do modelo, é do custo
 
-Com 30% de chance de defeito, paro a máquina? Depende. Se parar custa 1.000 reais e a quebra custa 9.000, vale parar sempre que a chance superar
+Com 30% de chance de defeito, paro a máquina? Depende. Se parar custa 1.000 reais e a quebra custa 9.000, vale parar sempre que a chance superar o **limiar de custo mínimo**:
 
 ```math
 p^{*} = \frac{1000}{1000 + 9000} = 10\%
@@ -64,11 +64,11 @@ Um detector acerta 95% das máquinas defeituosas e dá alarme falso em 5% das s�
 \frac{9{,}5}{9{,}5 + 49{,}5} \approx 16\%
 ```
 
-De cada seis alarmes, cinco são falsos, embora o detector seja bom. Quando o defeito é **raro**, até um erro pequeno sobre muitas máquinas sãs produz uma multidão. Este cálculo, conhecido como teorema de Bayes, deveria acompanhar todo painel de alarmes.
+De cada seis alarmes, cinco são falsos, embora o detector seja bom. Quando o defeito é **raro**, até um erro pequeno sobre muitas máquinas sãs produz uma multidão. Os 16% são a **precisão** do alarme, também chamada de valor preditivo positivo, e o susto é o **paradoxo da taxa base**. Este cálculo, conhecido como teorema de Bayes, deveria acompanhar todo painel de alarmes.
 
 ### 5. Somar pequenas suspeitas
 
-Um sensor que se desvia aos poucos nunca parece errado em uma leitura isolada. A **soma acumulada** guarda cada pequena desconfiança. Se o erro vai ora para um lado, ora para outro, as parcelas se compensam. Se vai sempre para o mesmo, a soma dispara. É como notar que um amigo chega sempre cinco minutos atrasado: cada vez, nada. Em vinte vezes, um padrão.
+Um sensor que se desvia aos poucos nunca parece errado em uma leitura isolada. A **soma acumulada**, ou **CUSUM**, guarda cada pequena desconfiança. Se o erro vai ora para um lado, ora para outro, as parcelas se compensam. Se vai sempre para o mesmo, a soma dispara. É como notar que um amigo chega sempre cinco minutos atrasado: cada vez, nada. Em vinte vezes, um padrão.
 
 ### 6. Crescimento que engana
 

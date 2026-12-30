@@ -35,19 +35,19 @@ Este capítulo reúne o que veio antes: o balanço do capítulo 1, os passos num
 
 ### 1. Ensinar o modelo a ser aquele equipamento
 
-O projeto descreve um tanque genérico. O tanque real tem sujeira, folga e desgaste. Calibrar é girar os botões do modelo até que a curva calculada passe pelos pontos medidos, minimizando a soma dos **quadrados** das diferenças. O quadrado evita que erros positivos e negativos se cancelem e castiga mais os grandes.
+O projeto descreve um tanque genérico. O tanque real tem sujeira, folga e desgaste. Calibrar é girar os botões do modelo até que a curva calculada passe pelos pontos medidos, minimizando a soma dos **quadrados** das diferenças. O quadrado evita que erros positivos e negativos se cancelem e castiga mais os grandes. É o método dos **mínimos quadrados**, e a soma que se quer diminuir se chama **função objetivo**.
 
 Mas nem todo ensaio ensina. Se o tanque está parado em equilíbrio, com entrada igual à saída, uma bomba forte com furo grande explica os dados tão bem quanto uma bomba fraca com furo pequeno. Só se descobre a **razão** entre eles. É como saber que duas pessoas têm juntas 50 anos: falta uma equação. Para aprender sobre um sistema, é preciso **perturbá-lo**.
 
 ### 2. Duas opiniões, uma decisão
 
-O modelo prevê nível de 100 cm, com dúvida de ±2. O sensor diz 105, com dúvida de ±1. Em quem acreditar? Nos dois, com pesos. A incerteza ao quadrado chama-se variância: 4 para o modelo e 1 para o sensor. O ganho é
+O modelo prevê nível de 100 cm, com dúvida de ±2. O sensor diz 105, com dúvida de ±1. Em quem acreditar? Nos dois, com pesos. A incerteza ao quadrado chama-se variância: 4 para o modelo e 1 para o sensor. O **ganho de Kalman** é
 
 ```math
 K = \frac{\text{variância do modelo}}{\text{variância do modelo} + \text{variância do sensor}} = \frac{4}{4+1} = 0{,}8
 ```
 
-A nova estimativa parte da previsão e anda 80% do caminho em direção à medida:
+A diferença entre a medida e a previsão se chama **inovação**. A nova estimativa parte da previsão e anda 80% dessa distância em direção à medida:
 
 ```math
 100 + 0{,}8 \times (105 - 100) = 104
@@ -57,11 +57,11 @@ E a nova variância é $`(1 - 0{,}8) \times 4 = 0{,}8`$, uma dúvida de ±0,9. R
 
 ### 3. A surpresa como sensor
 
-Se o modelo está certo, os resíduos se espalham em torno de zero. Se de repente ficam **sempre** negativos, algo que o modelo desconhece está acontecendo. Um tanque que insiste em ficar abaixo do previsto está perdendo água. Sem comprar um medidor de vazamento, o gêmeo estima a fuga. Chama-se **sensor virtual**.
+Se o modelo está certo, os resíduos se espalham em torno de zero. Se de repente ficam **sempre** negativos, algo que o modelo desconhece está acontecendo. Um tanque que insiste em ficar abaixo do previsto está perdendo água. Sem comprar um medidor de vazamento, o gêmeo estima a fuga. Chama-se **sensor virtual**, e o truque de pôr a fuga na lista do que se estima é o **aumento de estado**.
 
 ### 4. Ensaiar o futuro
 
-Posso desligar a bomba por alguns minutos? Em vez de uma previsão, simulam-se milhares, cada uma com valores sorteados dentro das dúvidas conhecidas, e conta-se em quantas algo dá errado:
+Posso desligar a bomba por alguns minutos? Em vez de uma previsão, simulam-se milhares, cada uma com valores sorteados dentro das dúvidas conhecidas, e conta-se em quantas algo dá errado. É a **estimativa por Monte Carlo**, do capítulo 11:
 
 ```math
 \text{risco} \approx \frac{\text{casos ruins}}{\text{casos simulados}}

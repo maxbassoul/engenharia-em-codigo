@@ -27,7 +27,8 @@ Está aí, em miniatura, a força e o risco dos modelos de linguagem. Eles são 
 | **Alucinação** | Resposta convincente e falsa |
 | **Recuperação (RAG)** | Buscar trechos em documentos confiáveis antes de responder |
 | **Agente** | Modelo que, além de escrever, usa ferramentas |
-| **Injeção de instruções** | Ordem escondida em um texto que o modelo lê |
+| **Injeção de instruções** | Ordem escondida em um texto que o modelo lê (em inglês, *prompt injection*) |
+| **Número de uso único** | Marca que impede a mesma ordem de valer duas vezes (em inglês, *nonce*) |
 | **Humano no circuito** | Pessoa que precisa aprovar antes de a ação acontecer |
 
 ## As ideias por trás das fórmulas
@@ -52,21 +53,21 @@ Temperatura baixa repete o favorito. Alta, arrisca. Nenhum valor transforma o so
 
 ### 2. Prestar atenção
 
-"A bomba empurrou a água para o tanque porque **ele** estava vazio." Quem é "ele"? Cada palavra faz uma pergunta e oferece uma etiqueta. Compara-se a pergunta de "ele" com as etiquetas das outras, o softmax converte as semelhanças em porcentagens, e o significado de "ele" passa a ser uma mistura, com maior peso para "tanque". Esse mecanismo, publicado em 2017 com a arquitetura Transformer, está na base dos assistentes atuais.
+"A bomba empurrou a água para o tanque porque **ele** estava vazio." Quem é "ele"? Cada palavra faz uma pergunta e oferece uma etiqueta. Compara-se a pergunta de "ele" com as etiquetas das outras, o softmax converte as semelhanças em porcentagens, e o significado de "ele" passa a ser uma mistura, com maior peso para "tanque". O nome completo é **atenção por produto escalar escalonado**. Esse mecanismo, publicado em 2017 com a arquitetura Transformer, está na base dos assistentes atuais.
 
 ### 3. Encontrar a página certa
 
-Para comparar textos, transforme-os em listas de números. Palavras raras merecem mais peso: "de" aparece em toda parte e não distingue nada, "cavitação" distingue muito. O peso cresce com o logaritmo da raridade. Depois, mede-se o **ângulo** entre as listas:
+Para comparar textos, transforme-os em listas de números. Palavras raras merecem mais peso: "de" aparece em toda parte e não distingue nada, "cavitação" distingue muito. O peso cresce com o logaritmo da raridade, na **ponderação TF-IDF**: TF é a frequência da palavra na página, e IDF, a raridade dela no conjunto. Depois, mede-se o **ângulo** entre as listas, com a **similaridade de cosseno**:
 
 ```math
 \cos\theta = \frac{\text{produto das listas}}{\text{tamanho de uma} \times \text{tamanho da outra}}
 ```
 
-Cosseno 1 indica mesma direção, isto é, mesmo assunto. Zero indica nenhuma palavra em comum. Essa busca não sabe que "esquentando" e "superaquecendo" são parentes. Para isso existem representações aprendidas, que aproximam palavras de sentido próximo.
+Cosseno 1 indica mesma direção, isto é, mesmo assunto. Zero indica nenhuma palavra em comum. Essa busca não sabe que "esquentando" e "superaquecendo" são parentes. Para isso existem representações aprendidas, os *embeddings*, que aproximam palavras de sentido próximo.
 
 ### 4. A corrente dos pequenos erros
 
-Um agente que acerta 95% das vezes em cada passo parece bom. Em dez passos independentes,
+Um agente que acerta 95% das vezes em cada passo parece bom. Em dez passos independentes, a **confiabilidade em série** dá
 
 ```math
 0{,}95^{10} \approx 60\%

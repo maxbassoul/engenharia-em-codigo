@@ -34,7 +34,7 @@ Hans Moravec observou, nos anos 1980, que é relativamente fácil fazer um compu
 
 ### 1. Seguir o braço até a mão
 
-Um braço com dois elos de 1 m, ombro a 30° e cotovelo dobrado mais 60°, tem o segundo elo apontando para 90°. Somam-se os dois trechos:
+Um braço com dois elos de 1 m, ombro a 30° e cotovelo dobrado mais 60°, tem o segundo elo apontando para 90°. Somam-se os dois trechos, com as **equações da cinemática direta**:
 
 ```math
 x = \cos 30^\circ + \cos 90^\circ = 0{,}87, \qquad y = \mathrm{sen}\, 30^\circ + \mathrm{sen}\, 90^\circ = 1{,}50
@@ -48,7 +48,7 @@ x = \cos 30^\circ + \cos 90^\circ = 0{,}87, \qquad y = \mathrm{sen}\, 30^\circ +
 
 ### 3. Mover sem trancos
 
-Um elevador bom arranca devagar e para devagar. O percurso de quinto grau faz com que velocidade e aceleração sejam zero no começo e no fim:
+Um elevador bom arranca devagar e para devagar. O percurso de quinto grau, chamado de **polinômio de mínimo solavanco**, faz com que velocidade e aceleração sejam zero no começo e no fim:
 
 ```math
 s(f) = 10f^{3} - 15f^{4} + 6f^{5}
@@ -60,7 +60,7 @@ Há posturas traiçoeiras. Com o braço totalmente esticado, tente mover a mão 
 
 ### 4. Por que o longe parece pequeno
 
-Uma câmera projeta o mundo por um ponto. Um objeto de tamanho $`X`$, à distância $`Z`$, ocupa na imagem
+Uma câmera projeta o mundo por um ponto. Um objeto de tamanho $`X`$, à distância $`Z`$, ocupa na imagem, pela **projeção perspectiva**,
 
 ```math
 u = f\,\frac{X}{Z}
@@ -70,11 +70,11 @@ Com $`f = 800`$ pixels, uma caixa de meio metro ocupa 200 pixels a 2 m e 100 pix
 
 ### 5. Ver é subtrair
 
-Uma linha de pixels mostra 20, 21, 19, 20, 60, 180, 201, 199. Onde está a beirada? Onde a **diferença entre vizinhos** é grande. O computador desliza uma janelinha sobre a imagem, multiplica e soma, operação chamada **convolução**. Mudando os números da janela, ela passa a borrar, realçar ou detectar contornos. As redes neurais de visão usam a mesma operação, com uma diferença: os números da janela são aprendidos.
+Uma linha de pixels mostra 20, 21, 19, 20, 60, 180, 201, 199. Onde está a beirada? Onde a **diferença entre vizinhos** é grande. O computador desliza uma janelinha sobre a imagem, multiplica e soma, operação chamada **convolução**. A janelinha se chama **máscara**, ou *kernel*, em inglês. Mudando os números da janela, ela passa a borrar, realçar ou detectar contornos. As redes neurais de visão usam a mesma operação, com uma diferença: os números da janela são aprendidos.
 
 ### 6. Separar objeto de fundo
 
-O histograma de uma foto com peças claras em fundo escuro tem dois morros. O método de Otsu, de 1979, testa todos os cortes e fica com o que deixa os dois grupos mais distintos. Não há palpite humano, e por isso ele se adapta quando a luz muda de modo uniforme.
+O histograma de uma foto com peças claras em fundo escuro tem dois morros. Separar os dois por um corte se chama **limiarização**. O método de Otsu, de 1979, testa todos os cortes e fica com o que deixa os dois grupos mais distintos. Não há palpite humano, e por isso ele se adapta quando a luz muda de modo uniforme.
 
 ## Por que a iluminação vale mais que o algoritmo
 
