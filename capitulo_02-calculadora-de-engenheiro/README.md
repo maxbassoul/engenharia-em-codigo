@@ -41,7 +41,7 @@ Cada bit dobra a quantidade de combinações. Com 1 bit há 2, com 2 bits há 4 
 \text{combinações} = 2^{b}
 ```
 
-Se metade delas for usada para os negativos, o maior inteiro com sinal é $`2^{b-1}-1`$. Com 32 bits, isso dá 2 147 483 647. Muitos sistemas antigos contam o tempo em segundos a partir de 1º de janeiro de 1970 usando exatamente esse espaço. Dividindo pelo número de segundos em um ano, chega-se a cerca de 68 anos. Por isso esses relógios param de funcionar em **janeiro de 2038**. É um problema com data marcada.
+Se metade delas for usada para os negativos, arranjo chamado de **complemento de dois**, o maior inteiro com sinal é $`2^{b-1}-1`$. Com 32 bits, isso dá 2 147 483 647. Muitos sistemas antigos contam o tempo em segundos a partir de 1º de janeiro de 1970 usando exatamente esse espaço. Dividindo pelo número de segundos em um ano, chega-se a cerca de 68 anos. Por isso esses relógios param de funcionar em **janeiro de 2038**. É um problema com data marcada.
 
 ### 2. A régua que se estica
 
@@ -59,7 +59,7 @@ Quer saber o peso do gato? Suba na balança com ele e depois sem ele. Se a balan
 
 ### 4. Fórmulas que ensinam proporções
 
-Uma fórmula vale menos pelo número que devolve do que pela relação que revela. A carga que faz uma coluna esbelta escapar para o lado depende do comprimento $`H`$ assim:
+Uma fórmula vale menos pelo número que devolve do que pela relação que revela. A carga que faz uma coluna **esbelta**, alta e fina, escapar para o lado é a **carga crítica de flambagem**, deduzida por Euler. Ela depende do comprimento $`H`$ assim:
 
 ```math
 P_{cr} \propto \frac{1}{H^{2}}

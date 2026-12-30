@@ -44,11 +44,11 @@ Nota 0 vira 50%. Nota 2 vira 88%. Nota −2 vira 12%. A curva é íngreme no mei
 
 ### 2. Aprender é descer a montanha dos erros
 
-Defina uma medida do erro, calcule para que lado ela diminui e dê um passo. É a descida do gradiente, do capítulo 10. Em uma rede neural, a mesma ideia se aplica a milhares de coeficientes, e a **retropropagação** distribui a culpa: começa no erro da saída e caminha para trás, perguntando a cada peso "quanto você contribuiu para isso?". O nome assusta. A ferramenta é a regra da cadeia do cálculo.
+Defina uma medida do erro, calcule para que lado ela diminui e dê um passo. É a descida pelo gradiente, do capítulo 10. Em uma rede neural, a mesma ideia se aplica a milhares de coeficientes, e a **retropropagação** distribui a culpa: começa no erro da saída e caminha para trás, perguntando a cada peso "quanto você contribuiu para isso?". O nome assusta. A ferramenta é a regra da cadeia do cálculo.
 
 ### 3. A decisão não é do modelo, é do custo
 
-Com 30% de chance de defeito, paro a máquina? Depende. Se parar custa 1 000 reais e a quebra custa 9 000, vale parar sempre que a chance superar
+Com 30% de chance de defeito, paro a máquina? Depende. Se parar custa 1.000 reais e a quebra custa 9 000, vale parar sempre que a chance superar
 
 ```math
 p^{*} = \frac{1000}{1000 + 9000} = 10\%

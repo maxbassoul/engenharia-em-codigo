@@ -8,7 +8,7 @@
 
 > **Pergunta da aula.** Como ouvir o que os dados dizem sem ser enganado pelo que eles escondem?
 
-![À esquerda, um único valor de 50 leva a média para 18, enquanto a mediana fica em 10. À direita, a corrente de 13,6 miliampères corresponde a 6 bar](./imagens/aula.png)
+![À esquerda, um único valor de 50 leva a média para 18, enquanto a mediana fica em 10. À direita, a corrente de 13,6 miliamperes corresponde a 6 bar](./imagens/aula.png)
 
 ## Uma história para começar
 
@@ -24,7 +24,7 @@ O erro que ele evitou chama-se **viés de sobrevivência**. A primeira pergunta 
 | **Série temporal** | Dados ordenados no tempo |
 | **Média** | O valor que cada um teria se o total fosse dividido por igual |
 | **Mediana** | O valor do meio, depois de colocar todos em ordem |
-| **Valor atípico (*outlier*)** | Observação muito distante das demais. Pode ser erro ou descoberta |
+| **Valor extremo (*outlier*)** | Observação muito distante das demais. Pode ser erro ou descoberta |
 | **Dado faltante** | Medida que deveria existir e não existe. Diferente de zero |
 | **Viés de seleção** | Distorção causada pelo modo como os dados foram escolhidos |
 | **Rastreabilidade** | Capacidade de dizer de onde veio cada número e o que foi feito com ele |
@@ -45,7 +45,7 @@ E por que começar em 4, e não em zero? Porque assim o zero fica livre para sig
 
 ### 2. Média e mediana respondem a perguntas diferentes
 
-Considere as medidas 10, 11, 9, 10 e 50. A média é
+Considere as medidas 10, 11, 9, 10 e 50. A **média aritmética** é
 
 ```math
 \bar{x} = \frac{10 + 11 + 9 + 10 + 50}{5} = 18
@@ -57,7 +57,7 @@ Não existe a melhor das duas. Para a conta de energia, o que importa é o total
 
 ### 3. Uma régua resistente para achar o estranho
 
-Para decidir se 50 é estranho, é preciso saber quanto os dados costumam variar. Tome a distância de cada um até a mediana (0, 1, 1, 0, 40) e calcule a mediana dessas distâncias: 1. Esse é o **desvio mediano absoluto**. O valor 50 está a 40 desvios do centro, o que é muito suspeito. Usar mediana duas vezes evita que o próprio valor absurdo estrague a régua que deveria flagrá-lo.
+Para decidir se 50 é estranho, é preciso saber quanto os dados costumam variar. Tome a distância de cada um até a mediana (0, 1, 1, 0, 40) e calcule a mediana dessas distâncias: 1. Esse é o **desvio absoluto mediano**. O valor 50 está a 40 desvios do centro, o que é muito suspeito. Usar mediana duas vezes evita que o próprio valor absurdo estrague a régua que deveria flagrá-lo.
 
 ### 4. Potência não é energia
 
@@ -67,7 +67,7 @@ Potência é o ritmo, como a velocidade do carro. Energia é o acumulado, como a
 \text{energia} = \text{potência} \times \text{tempo}
 ```
 
-Um aparelho de 2 kW ligado por 3 h consome 6 kWh. Quando a potência varia, soma-se pedacinho por pedacinho. Já o **fator de carga** (potência média dividida pela máxima) mede quanto a instalação é bem aproveitada: perto de 1, o uso é parelho. Perto de 0, paga-se por uma estrutura que passa o dia ociosa.
+Um aparelho de 2 kW ligado por 3 h consome 6 kWh. Quando a potência varia, soma-se pedacinho por pedacinho. A maior potência média em um intervalo, que no Brasil é de 15 minutos, é a **demanda**, cobrada à parte nas fábricas. Já o **fator de carga** (potência média dividida pela máxima) mede quanto a instalação é bem aproveitada: perto de 1, o uso é parelho. Perto de 0, paga-se por uma estrutura que passa o dia ociosa.
 
 ## Por que guardar o que foi descartado
 

@@ -21,7 +21,7 @@ Os programadores eram experientes. O que faltou foi **processo**: conferência d
 | Termo | O que quer dizer | Equivalente fora do computador |
 |:--|:--|:--|
 | **Contrato** | O que a função exige receber e promete devolver | Especificação de compra |
-| **Validação de entrada** | Recusa de dados absurdos antes de usá-los | Inspeção de recebimento |
+| **Validação de entrada** | Recusa de dados absurdos antes de usá-los, base da **programação defensiva** | Inspeção de recebimento |
 | **Teste automatizado** | Programa que verifica outro programa | Ensaio de qualidade |
 | **Controle de versão** | Histórico de quem mudou o quê e quando | Livro de ocorrências da obra |
 | **Função de resumo (*hash*)** | Impressão digital de um conteúdo | Lacre numerado |
@@ -32,7 +32,7 @@ Os programadores eram experientes. O que faltou foi **processo**: conferência d
 
 ### 1. Quanto preciso testar?
 
-Se uma falha aparece com probabilidade $`q`$ a cada uso, a chance de **não** a ver em $`n`$ testes é $`(1-q)`$ multiplicado por si mesmo $`n`$ vezes. Portanto,
+Se uma falha aparece com probabilidade $`q`$ a cada uso, a chance de **não** a ver em $`n`$ testes é $`(1-q)`$ multiplicado por si mesmo $`n`$ vezes. A chance de vê-la é o que falta para 1, a **regra da probabilidade complementar**:
 
 ```math
 P(\text{ver a falha}) = 1 - (1 - q)^{n}
@@ -42,7 +42,7 @@ Para uma falha que ocorre 1 vez em 100, dez testes a revelam em apenas 9,6% dos 
 
 ### 2. Procurar cortando ao meio
 
-Pense em um número entre 1 e 1 000 000. Quantas perguntas de sim ou não são necessárias para descobri-lo? Cada boa pergunta elimina metade:
+Pense em um número entre 1 e 1 000 000. Quantas perguntas de sim ou não são necessárias para descobri-lo? Cada boa pergunta elimina metade. É a **busca binária**:
 
 ```math
 \text{perguntas} = \lceil \log_{2} N \rceil
@@ -63,7 +63,7 @@ Se cada registro inclui a impressão digital do anterior, os registros formam um
 
 ### 4. Lacre com segredo
 
-O *hash* sozinho mostra que o texto mudou, porém qualquer um sabe calculá-lo. Para provar a **origem**, mistura-se ao texto uma chave que só os dois lados conhecem. Esse é o HMAC. Quem não tem a chave não consegue produzir o lacre certo, mesmo lendo todas as mensagens.
+O *hash* sozinho mostra que o texto mudou, porém qualquer um sabe calculá-lo. Para provar a **origem**, mistura-se ao texto uma chave que só os dois lados conhecem. Esse é o HMAC. Quem não tem a chave não consegue produzir o lacre certo, mesmo lendo todas as mensagens. Na hora de conferir, a comparação deve gastar sempre o mesmo tempo. Se parasse na primeira letra errada, um invasor mediria essa diferença e descobriria o lacre aos poucos, no chamado **ataque de temporização**.
 
 ## Por que separar dado de ordem
 

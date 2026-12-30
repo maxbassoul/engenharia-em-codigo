@@ -40,11 +40,11 @@ Volte à horta. A área cresce, chega ao máximo e diminui. No ponto mais alto, 
 A(x) = 20x - x^{2}, \qquad \frac{dA}{dx} = 20 - 2x = 0 \;\Rightarrow\; x = 10
 ```
 
-Dez por dez, provado para qualquer caso, sem testar nenhum. O mesmo raciocínio acha a carga elétrica que recebe mais potência, o ângulo do maior alcance e o lote de compra mais barato.
+Dez por dez, provado para qualquer caso, sem testar nenhum. O mesmo raciocínio acha a carga elétrica que recebe mais potência (o **teorema da máxima transferência de potência**), o ângulo do maior alcance e o lote de compra mais barato.
 
 ### 2. A cadeia da viga
 
-Uma viga carregada responde em uma sequência em que cada elo é a soma acumulada (integral) do anterior:
+Uma viga carregada responde em uma sequência em que cada elo é a soma acumulada (integral) do anterior. É a teoria de vigas de **Euler e Bernoulli**:
 
 ```math
 \text{carga} \to \text{força cortante} \to \text{momento fletor} \to \text{inclinação} \to \text{deslocamento}
@@ -60,7 +60,7 @@ Dobre o vão e a flecha fica $`2^4 = 16`$ vezes maior. Embaixo estão os dois mo
 
 ### 3. O equilíbrio como instrumento de medida
 
-Uma balança de pratos não precisa ser graduada: basta que fique nivelada. A ponte de Wheatstone faz isso com resistores. Quando os dois lados se equilibram, a razão entre as resistências é igual nos dois:
+Uma balança de pratos não precisa ser graduada: basta que fique nivelada. A ponte de Wheatstone faz isso com resistores. Quando os dois lados se equilibram, a razão entre as resistências é igual nos dois. É a **condição de equilíbrio da ponte de Wheatstone**:
 
 ```math
 \frac{R_1}{R_2} = \frac{R_3}{R_4}
@@ -70,7 +70,7 @@ Com $`R_1 = 100`$, $`R_2 = 200`$ e $`R_3 = 330`$ ohms, o resistor desconhecido v
 
 ### 4. Aproximar sabendo o erro
 
-Para ângulos pequenos, em radianos, vale $`\mathrm{sen}\, x \approx x`$. Quão pequenos? A série de Taylor escreve a função como uma soma de termos cada vez menores, e o primeiro termo desprezado indica o tamanho do erro:
+Para ângulos pequenos, em radianos, vale $`\mathrm{sen}\, x \approx x`$. Quão pequenos? A **série de Taylor** escreve a função como uma soma de termos cada vez menores, e o primeiro termo desprezado indica o tamanho do erro:
 
 ```math
 \mathrm{sen}\, x = x - \frac{x^{3}}{6} + \dots

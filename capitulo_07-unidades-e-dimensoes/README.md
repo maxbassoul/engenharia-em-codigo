@@ -41,7 +41,7 @@ v = C\,\sqrt{g\,h}
 
 As unidades entregaram a forma da lei. Falta só a constante $`C`$, que um único experimento revela, $`\sqrt{2}`$ neste caso. De 5 m de altura, chega-se a 9,9 m/s, cerca de 36 km/h. E a massa? Note que não havia como encaixar quilogramas: a fórmula já avisa que o peso da pedra não importa, se desprezarmos o ar.
 
-### 2. O teorema de Buckingham, em uma frase
+### 2. O teorema Pi de Buckingham, em uma frase
 
 Se um problema tem $`n`$ grandezas e usa $`k`$ dimensões básicas, ele pode ser descrito por apenas
 
@@ -63,7 +63,7 @@ Uma bactéria nadando e uma baleia nadando estão ambas na água, mas em mundos 
 
 ### 4. Do modelo ao real
 
-Em um ensaio de ondas, com escala 1:16, iguala-se o número de Froude. A velocidade diminui pela raiz da escala, e a força aumenta com o cubo:
+Em um ensaio de ondas, com escala 1:16, iguala-se o número de Froude. Pela **lei de semelhança de Froude**, a velocidade diminui pela raiz da escala, e a força aumenta com o cubo:
 
 ```math
 v_{\text{modelo}} = \frac{v_{\text{real}}}{\sqrt{16}}, \qquad F_{\text{real}} = 16^{3} \, F_{\text{modelo}}

@@ -33,7 +33,7 @@ Nossos olhos são excelentes para perceber alinhamento, agrupamento e exceção,
 
 ### 1. Correlação: caminhar juntos
 
-O coeficiente $`r`$ vai de −1 a 1. Perto de 1, quando uma grandeza sobe, a outra sobe na mesma proporção. Perto de −1, uma sobe e a outra desce. Perto de 0, não há relação **em linha reta**, o que não impede que exista outra. A conta multiplica os desvios de cada ponto em relação às médias:
+O **coeficiente de correlação de Pearson**, $`r`$, vai de −1 a 1. Perto de 1, quando uma grandeza sobe, a outra sobe na mesma proporção. Perto de −1, uma sobe e a outra desce. Perto de 0, não há relação **em linha reta**, o que não impede que exista outra. A conta multiplica os desvios de cada ponto em relação às médias:
 
 ```math
 r = \frac{\text{soma de } (\text{desvio de } x)(\text{desvio de } y)}{\text{fator que ajusta a escala entre } -1 \text{ e } 1}
@@ -61,7 +61,7 @@ Há um limite de nitidez: com $`T`$ segundos de gravação, só dá para disting
 \Delta f = \frac{1}{T}
 ```
 
-Gravou 2 segundos? Separa meio hertz. Quer mais detalhe, grave por mais tempo.
+Gravou 2 segundos? Separa meio hertz. Quer mais detalhe, grave por mais tempo. Quando a gravação corta a onda no meio de um ciclo, cada pico se espalha pelos vizinhos, o que se chama **vazamento espectral**.
 
 ### 4. Cada ponto é a média dos vizinhos
 

@@ -50,7 +50,7 @@ Tente achar $`x`$ em $`x = \cos x`$. Não há como deixar $`x`$ sozinho de um la
 x_{\text{novo}} = g(x_{\text{atual}})
 ```
 
-Partindo de 1, a sequência é 0,5403; 0,8576; 0,6543; 0,7935; 0,7014; 0,7640… e vai fechando em torno de **0,7391**. Chama-se **ponto fixo**, porque o valor que entra é igual ao que sai. O método funciona quando $`g`$ não é íngreme demais perto da solução: cada volta encolhe o erro. Se for íngreme, o erro cresce e a espiral abre.
+Partindo de 1, a sequência é 0,5403; 0,8576; 0,6543; 0,7935; 0,7014; 0,7640… e vai fechando em torno de **0,7391**. Chama-se **ponto fixo**, porque o valor que entra é igual ao que sai. O método funciona quando $`g`$ não é íngreme demais perto da solução: cada volta encolhe o erro, e o **teorema do ponto fixo**, de Stefan Banach, garante a chegada. Se for íngreme, o erro cresce e a espiral abre.
 
 ### 3. O algoritmo mais antigo ainda em uso
 
@@ -58,7 +58,7 @@ Para o maior divisor comum de 84 e 36, divida e fique com o resto: 84 = 2 × 36 
 
 ### 4. Potências que surpreendem
 
-Para uma mesma vazão, com o atrito aproximadamente constante, a pressão perdida em um tubo varia com o diâmetro segundo
+Para uma mesma vazão, com o atrito aproximadamente constante, a pressão perdida em um tubo, dada pela **equação de Darcy-Weisbach**, varia com o diâmetro assim:
 
 ```math
 \Delta p \propto \frac{1}{D^{5}}

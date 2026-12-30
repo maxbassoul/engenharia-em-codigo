@@ -8,7 +8,7 @@
 
 > **Pergunta da aula.** Quando existem milhões de alternativas, como encontrar a melhor sem examinar todas?
 
-![À esquerda, a região de planos possíveis tem o melhor plano em um canto, com 20 mesas e 60 cadeiras. À direita, o passo da descida do gradiente define se ela é lenta, boa ou se foge](./imagens/aula.png)
+![À esquerda, a região de planos possíveis tem o melhor plano em um canto, com 20 mesas e 60 cadeiras. À direita, o passo da descida pelo gradiente define se ela é lenta, boa ou se foge](./imagens/aula.png)
 
 ## Uma história para começar
 
@@ -42,13 +42,13 @@ O asterisco é o costume para indicar "o valor ótimo". Isso explica um fato út
 
 ### 2. Descer na neblina
 
-Sem enxergar o vale, sinta a inclinação sob os pés e dê um passo morro abaixo:
+Sem enxergar o vale, sinta a inclinação sob os pés e dê um passo morro abaixo. É a **descida pelo gradiente**:
 
 ```math
 x_{\text{novo}} = x - \eta \times (\text{inclinação})
 ```
 
-A letra $`\eta`$ (eta) é o tamanho do passo. Para $`f(x) = (x-4)^2`$, partindo de 0 com $`\eta = 0{,}25`$, a sequência é 2, 3, 3,5, e a distância até o 4 cai pela metade a cada volta. Com $`\eta`$ pequeno demais, a caminhada não termina. Com $`\eta`$ maior que 1, neste exemplo, você salta para o outro lado do vale, cada vez mais longe. É o mesmo algoritmo, em essência, que treina as redes neurais do capítulo 19.
+A letra $`\eta`$ (eta) é o tamanho do passo, que na inteligência artificial se chama **taxa de aprendizado**. Com muitas variáveis, há uma inclinação para cada uma, e a lista de todas é o **gradiente**. Para $`f(x) = (x-4)^2`$, partindo de 0 com $`\eta = 0{,}25`$, a sequência é 2, 3, 3,5, e a distância até o 4 cai pela metade a cada volta. Com $`\eta`$ pequeno demais, a caminhada não termina. Com $`\eta`$ maior que 1, neste exemplo, você salta para o outro lado do vale, cada vez mais longe. É, no fundo, o mesmo algoritmo que treina as redes neurais do capítulo 19.
 
 ### 3. O melhor plano mora em um canto
 
@@ -62,19 +62,19 @@ As restrições recortam um polígono. Como lucro e limites são "retos", o melh
 
 | Plano | Lucro (reais) |
 |:--|--:|
-| 50 mesas, 0 cadeira | 4 000 |
-| 0 mesa, 80 cadeiras | 4 800 |
-| **20 mesas, 60 cadeiras** | **5 200** |
+| 50 mesas, 0 cadeira | 4.000 |
+| 0 mesa, 80 cadeiras | 4.800 |
+| **20 mesas, 60 cadeiras** | **5.200** |
 
 Com milhares de variáveis, o método simplex, criado por George Dantzig em 1947, visita os cantos com inteligência.
 
 ### 4. Quanto vale mais um pouco
 
-Com 101 unidades de madeira, o lucro sobe para 5 220. Com 81 horas, sobe para 5 240. Portanto, uma hora extra vale até **40 reais**, e uma unidade de madeira, **20**. Esse é o preço-sombra, e ele responde à pergunta que o gerente realmente faz: "onde devo investir?".
+Com 101 unidades de madeira, o lucro sobe para 5.220 reais. Com 81 horas, sobe para 5.240. Uma hora extra vale até **40 reais**, e uma unidade de madeira, **20**. Esse é o preço-sombra, e ele responde à pergunta que o gerente realmente faz: "onde devo investir?".
 
 ### 5. O equilíbrio dos últimos passos
 
-Você tem uma hora para estudar duas matérias. Se o próximo minuto rende mais em física que em química, mude para física. Quando o próximo minuto render igual nas duas, a divisão estará ótima. A mesma regra reparte a demanda elétrica entre usinas: enquanto uma produz o próximo megawatt-hora mais barato, vale transferir carga para ela. No melhor plano, os **custos marginais se igualam**, exceto nas usinas que já bateram em algum limite.
+Você tem uma hora para estudar duas matérias. Se o próximo minuto rende mais em física que em química, mude para física. Quando o próximo minuto render igual nas duas, a divisão estará ótima. A mesma regra reparte a demanda elétrica entre usinas, problema chamado de **despacho econômico**: enquanto uma produz o próximo megawatt-hora mais barato, vale transferir carga para ela. No melhor plano, os **custos marginais** (o custo de produzir uma unidade a mais) **se igualam**, exceto nas usinas que já bateram em algum limite.
 
 ## Por que o computador entrega absurdos
 

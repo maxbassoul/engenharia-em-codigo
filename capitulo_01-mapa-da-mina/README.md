@@ -50,7 +50,7 @@ Leia $`dx/dt`$ como "quanto $`x`$ muda por unidade de tempo". É a mesma ideia d
 
 ### 2. Andar no tempo com passos curtos
 
-Imagine um remédio que o corpo elimina à razão de 20% por hora. Quanto resta depois de três horas, começando com 100 mg? O jeito mais direto é o **método de Euler**: olhe o ritmo agora, suponha que ele valha durante um pequeno passo $`\Delta t`$ e avance.
+Imagine um remédio que o corpo elimina à razão de 20% por hora. Quanto resta depois de três horas, começando com 100 mg? O jeito mais direto é o **método de Euler explícito**: olhe o ritmo agora, suponha que ele valha durante um pequeno passo $`\Delta t`$ e avance.
 
 ```math
 x_{\text{depois}} = x_{\text{agora}} + \Delta t \times (\text{ritmo agora})
@@ -67,13 +67,13 @@ O método erra para baixo porque, dentro de cada hora, a eliminação vai ficand
 
 ### 3. O custo de crescer
 
-Quantas contas o computador faz quando o problema dobra de tamanho? Se o custo cresce com o **cubo** do tamanho $`n`$, então
+Quantas contas o computador faz quando o problema dobra de tamanho? É o caso da **eliminação de Gauss**, o método clássico para resolver um **sistema de equações lineares**: várias equações com várias incógnitas, todas ligadas entre si. Nela, o custo cresce com o **cubo** do tamanho $`n`$, e
 
 ```math
 \frac{\text{custo de } 2n}{\text{custo de } n} = \frac{(2n)^3}{n^3} = 8
 ```
 
-Dobrar o problema custa 8 vezes mais. Se o custo cresce em linha reta, dobrar o problema só dobra a espera. Essa diferença decide se a resposta sai hoje ou no mês que vem, e nenhum computador novo compensa um método ruim por muito tempo.
+Dobrar o problema custa 8 vezes mais. Se cada incógnita só se liga às vizinhas, como em uma viga dividida em trechos em fila, um método que aproveita isso (o **algoritmo de Thomas**) tem custo em linha reta, e dobrar o problema só dobra a espera. Essa diferença decide se a resposta sai hoje ou no mês que vem, e nenhum computador novo compensa um método ruim por muito tempo.
 
 ## Por que trabalhar assim
 

@@ -42,23 +42,23 @@ De 1 metro para 1 milímetro são 10 voltas, porque $`2^{10} = 1024`$. Ela não 
 
 ### 2. Newton: rápido e ousado
 
-Em vez de cortar ao meio, use a **inclinação** da curva. No ponto atual, trace a tangente e escorregue por ela até o zero:
+Em vez de cortar ao meio, o **método de Newton-Raphson** usa a **inclinação** da curva. No ponto atual, trace a tangente e escorregue por ela até o zero:
 
 ```math
 x_{\text{novo}} = x - \frac{f(x)}{f'(x)}
 ```
 
-A fração é "altura dividida pela inclinação", ou seja, a distância horizontal até o chão. Para a raiz de 10, partindo de 3, a primeira volta dá 3,1667 e a segunda dá 3,1623, já com quatro casas corretas. Perto da raiz, o número de algarismos certos **dobra** a cada volta. Longe dela, o método pode disparar para o lado errado. Por isso as bibliotecas combinam os dois: a segurança da bisseção com a pressa de Newton.
+A fração é "altura dividida pela inclinação", isto é, a distância horizontal até o chão. Para a raiz de 10, partindo de 3, a primeira volta dá 3,1667 e a segunda dá 3,1623, já com quatro casas corretas. Perto da raiz, o número de algarismos certos **dobra** a cada volta. Longe dela, o método pode disparar para o lado errado. Por isso as bibliotecas combinam os dois: a segurança da bisseção com a pressa de Newton.
 
 ### 3. Integrar é somar fatias
 
-A área sob uma curva pode ser cortada em tiras. Se o topo de cada tira for uma reta, temos trapézios. Para $`f(x) = x^2`$ entre 0 e 1, com 4 tiras, a soma é 0,34375. O valor exato é 0,33333. Erro de 3%, com quatro contas. Dobrar as tiras divide esse erro por 4.
+A área sob uma curva pode ser cortada em tiras. Se o topo de cada tira for uma reta, temos trapézios, e o método se chama **regra dos trapézios**. Para $`f(x) = x^2`$ entre 0 e 1, com 4 tiras, a soma é 0,34375. O valor exato é 0,33333. Erro de 3%, com quatro contas. Dobrar as tiras divide esse erro por 4.
 
 Pense no terreno de um rio: mede-se a largura a cada dez metros e somam-se os trapézios. O topógrafo faz integrais sem usar o nome.
 
 ### 4. Prever o futuro, um passo de cada vez
 
-Uma equação diferencial diz **para onde** o sistema vai a partir de onde está. Euler olha a direção no começo do passo e segue reto. Runge-Kutta de quarta ordem consulta a direção quatro vezes dentro do passo e tira uma média ponderada, dando mais peso ao meio.
+Uma equação diferencial diz **para onde** o sistema vai a partir de onde está. Euler olha a direção no começo do passo e segue reto. Runge-Kutta de quarta ordem consulta a direção quatro vezes dentro do passo e tira uma média ponderada: os pesos são 1, 2, 2 e 1, porque os olhares do meio representam melhor o passo inteiro.
 
 | Se eu cortar o passo pela metade | Trabalho | Erro |
 |:--|:-:|:-:|
@@ -69,7 +69,7 @@ Uma equação diferencial diz **para onde** o sistema vai a partir de onde está
 
 ### 5. Quando a simulação enlouquece
 
-Suponha algo que desaparece aos poucos, com tempo característico $`\tau`$. Euler multiplica o valor, a cada passo, por $`(1 - h/\tau)`$. Se $`h`$ for maior que $`2\tau`$, esse fator passa de 1 em tamanho e o valor **cresce**, com sinal alternado, quando deveria sumir. Não é imprecisão: é um comportamento inventado pelo método. Sempre que uma simulação oscilar de modo estranho, reduza o passo antes de culpar a física.
+Suponha algo que desaparece aos poucos, com tempo característico $`\tau`$. Euler multiplica o valor, a cada passo, por $`(1 - h/\tau)`$, o **fator de amplificação**. Se $`h`$ for maior que $`2\tau`$, esse fator passa de 1 em tamanho e o valor **cresce**, com sinal alternado, quando deveria sumir. Não é imprecisão: é um comportamento inventado pelo método. Sempre que uma simulação oscilar de modo estranho, reduza o passo antes de culpar a física.
 
 ## Por que aceitar uma resposta aproximada
 
