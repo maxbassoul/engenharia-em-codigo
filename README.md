@@ -1,6 +1,8 @@
-![Capa: Engenharia em Código, 21 capítulos, do primeiro cálculo ao gêmeo digital](./imagens/capa.png)
+<p align="center"><img src="./imagens/capa.png" width="300" alt="Capa do livro Engenharia em Código: Modelagem matemática, simulação e sistemas inteligentes em Python, 1ª edição, de Diego Marques de Carvalho"></p>
 
 # Engenharia em Código
+
+**Modelagem matemática, simulação e sistemas inteligentes em Python** · 1ª edição
 
 Repositório de apoio ao livro **Engenharia em Código**, do Prof. Dr. Diego Marques de Carvalho. Aqui estão os notebooks de todos os capítulos e, para cada um deles, uma aula escrita para quem está começando.
 

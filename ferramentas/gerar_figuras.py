@@ -1,5 +1,7 @@
 """Gera as figuras das aulas deste repositório.
 
+A capa (imagens/capa.png) é a do livro e não é gerada aqui.
+
 Uso, a partir da raiz do repositório:  python ferramentas/gerar_figuras.py
 Precisa de numpy e matplotlib. Todos os dados são calculados aqui mesmo;
 quando há ruído ou sorteio, a figura diz "dados simulados".
@@ -397,22 +399,6 @@ def respostas():
     salvar(fig, pasta(0))
 
 
-def capa():
-    fig = plt.figure(figsize=(14, 5)); ax = fig.add_axes([0, 0, 1, 1]); ax.set_xlim(0, 14); ax.set_ylim(0, 5); ax.axis("off")
-    ax.add_patch(Rectangle((0, 0), 14, 5, color=TINTA))
-    for x in np.arange(0, 14.1, .5): ax.axvline(x, color="#263242", lw=.7)
-    for y in np.arange(0, 5.1, .5): ax.axhline(y, color="#263242", lw=.7)
-    n = [(7.9, .9), (9.6, .9), (11.3, .9), (13.0, .9), (8.75, 2.35), (10.45, 2.35), (12.15, 2.35)]
-    for i, j in [(0, 1), (1, 2), (2, 3), (4, 5), (5, 6), (0, 4), (4, 1), (1, 5), (5, 2), (2, 6), (6, 3)]:
-        ax.plot(*zip(n[i], n[j]), color=AZUL, lw=5, solid_capstyle="round")
-    for p in n: ax.add_patch(Circle(p, .13, fc=TINTA, ec="white", lw=2.5, zorder=5))
-    x = np.linspace(7.9, 13, 400); ax.plot(x, 3.6 + .55 * np.exp(-(x - 7.9) / 2) * np.cos(6 * (x - 7.9)), color=LARANJA, lw=3)
-    ax.text(.7, 3.15, "Engenharia\nem Código", color="white", fontsize=43, weight="bold", va="center", linespacing=1.05)
-    ax.text(.73, 1.45, "21 capítulos, do primeiro cálculo ao gêmeo digital", color="#c9d3df", fontsize=16)
-    ax.text(.73, .85, "Prof. Dr. Diego Marques de Carvalho", color=LARANJA, fontsize=15, weight="bold")
-    d = RAIZ / "imagens"; d.mkdir(exist_ok=True); fig.savefig(d / "capa.png", dpi=110); plt.close(fig)
-
-
 def mapa():
     fig, ax = plt.subplots(figsize=(13, 6.6)); quadro(ax, 13, 6.6)
     grupos = [("Linguagem", "pensar com o computador", ["1 O mapa", "2 Números", "3 Lógica", "4 Dados", "5 Vetores e gráficos"], AZ_CL, AZUL),
@@ -425,7 +411,7 @@ def mapa():
         ax.text(x + 1.15, 6.2, g, ha="center", weight="bold", fontsize=14); ax.text(x + 1.15, 5.83, s, ha="center", color=CINZA, fontsize=9.3)
         for j, t in enumerate(c): caixa(ax, x, 4.85 - j * .92, 2.3, .72, t, cor, bd, 11)
         if i < 4: seta(ax, (x + 2.05, 6.28), (x + 2.85, 6.28))
-    d = RAIZ / "imagens"; salvar(fig, d / "mapa-da-jornada.png")
+    d = RAIZ / "imagens"; d.mkdir(exist_ok=True); salvar(fig, d / "mapa-da-jornada.png")
 
 
 def ciclo():
@@ -440,7 +426,7 @@ def ciclo():
 
 
 if __name__ == "__main__":
-    capa(); mapa(); ciclo(); respostas()
+    mapa(); ciclo(); respostas()
     for numero in range(1, 22):
         globals()[f"cap{numero:02d}"]()
     print("Figuras geradas.")
