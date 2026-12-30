@@ -101,7 +101,7 @@ O **art. 4º, inciso II**, pede modelos **estatísticos e computacionais** com v
 
 ## Teste-se
 
-**1.** Parar uma máquina à toa custa 500 reais. Não parar e quebrar custa 24 500. A partir de que chance vale parar?
+**1.** Parar uma máquina à toa custa 500 reais. Não parar e quebrar custa 24.500. A partir de que chance vale parar?
 
 **2.** O mesmo detector do paradoxo é usado em uma frota em que 50% das máquinas têm defeito. O alarme passa a ser confiável?
 
