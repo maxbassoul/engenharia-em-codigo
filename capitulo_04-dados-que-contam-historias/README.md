@@ -4,6 +4,8 @@
 
 [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/maxbassoul/engenharia-em-codigo/blob/main/capitulo_04-dados-que-contam-historias/capitulo_04.ipynb) &nbsp; [Ver o notebook](./capitulo_04.ipynb)
 
+<sub>Códigos de uso educacional. [Veja o que é permitido na licença](../LICENSE.md).</sub>
+
 > **Pergunta da aula.** Como ouvir o que os dados dizem sem ser enganado pelo que eles escondem?
 
 ![À esquerda, um único valor de 50 leva a média para 18, enquanto a mediana fica em 10. À direita, a corrente de 13,6 miliampères corresponde a 6 bar](./imagens/aula.png)

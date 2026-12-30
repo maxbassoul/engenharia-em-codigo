@@ -4,6 +4,8 @@
 
 [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/maxbassoul/engenharia-em-codigo/blob/main/capitulo_03-decidir-repetir-nomear/capitulo_03.ipynb) &nbsp; [Ver o notebook](./capitulo_03.ipynb)
 
+<sub>Códigos de uso educacional. [Veja o que é permitido na licença](../LICENSE.md).</sub>
+
 > **Pergunta da aula.** Que três ideias bastam para escrever qualquer programa, de uma geladeira a uma sonda espacial?
 
 ![À esquerda, a repetição de um cálculo converge em espiral para 0,7391. À direita, uma geladeira liga em 6 graus e desliga em 3 graus](./imagens/aula.png)

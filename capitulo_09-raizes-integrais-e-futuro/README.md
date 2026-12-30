@@ -4,6 +4,8 @@
 
 [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/maxbassoul/engenharia-em-codigo/blob/main/capitulo_09-raizes-integrais-e-futuro/capitulo_09.ipynb) &nbsp; [Ver o notebook](./capitulo_09.ipynb)
 
+<sub>Códigos de uso educacional. [Veja o que é permitido na licença](../LICENSE.md).</sub>
+
 > **Pergunta da aula.** O que fazer quando a equação existe, a resposta existe e nenhuma fórmula consegue chegar até ela?
 
 ![À esquerda, o método de Newton parte do palpite 5 e escorrega pela tangente até a raiz de 10. À direita, dobrar o número de passos divide o erro de Euler por 2 e o de Runge-Kutta por 16](./imagens/aula.png)

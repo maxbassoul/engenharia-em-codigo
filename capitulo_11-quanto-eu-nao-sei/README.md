@@ -4,6 +4,8 @@
 
 [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/maxbassoul/engenharia-em-codigo/blob/main/capitulo_11-quanto-eu-nao-sei/capitulo_11.ipynb) &nbsp; [Ver o notebook](./capitulo_11.ipynb)
 
+<sub>Códigos de uso educacional. [Veja o que é permitido na licença](../LICENSE.md).</sub>
+
 > **Pergunta da aula.** Por que uma medida sem margem de dúvida diz menos do que uma medida que confessa a própria ignorância?
 
 ![À esquerda, vinte intervalos de confiança simulados, um deles sem o valor real. À direita, um triângulo retângulo mostra que tolerâncias 3 e 4 se combinam em 5](./imagens/aula.png)

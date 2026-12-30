@@ -4,6 +4,8 @@
 
 [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/maxbassoul/engenharia-em-codigo/blob/main/capitulo_07-unidades-e-dimensoes/capitulo_07.ipynb) &nbsp; [Ver o notebook](./capitulo_07.ipynb)
 
+<sub>Códigos de uso educacional. [Veja o que é permitido na licença](../LICENSE.md).</sub>
+
 > **Pergunta da aula.** Quanto de uma lei da física dá para descobrir sem fazer nenhum experimento, só olhando as unidades?
 
 ![À esquerda, a velocidade de queda na Terra, em Marte e na Lua forma três curvas. À direita, dividida pela raiz de g vezes h, tudo vira o mesmo número, 1,41](./imagens/aula.png)

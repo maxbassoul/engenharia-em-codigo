@@ -4,6 +4,8 @@
 
 [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/maxbassoul/engenharia-em-codigo/blob/main/capitulo_17-dar-forma/capitulo_17.ipynb) &nbsp; [Ver o notebook](./capitulo_17.ipynb)
 
+<sub>Códigos de uso educacional. [Veja o que é permitido na licença](../LICENSE.md).</sub>
+
 > **Pergunta da aula.** Como descrever uma forma, com toda a sua beleza e complicação, usando apenas números?
 
 ![À esquerda, uma curva de Bézier comandada por quatro pontos passa por 2, 3 no meio. À direita, a área que falta ao polígono em relação ao círculo cai conforme aumentam os lados](./imagens/aula.png)

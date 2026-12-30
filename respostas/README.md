@@ -4,6 +4,8 @@
 
 [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/maxbassoul/engenharia-em-codigo/blob/main/respostas/respostas.ipynb) &nbsp; [Ver o notebook](./respostas.ipynb)
 
+<sub>Códigos de uso educacional. [Veja o que é permitido na licença](../LICENSE.md).</sub>
+
 > **Pergunta da aula.** O gabarito serve para conferir ou para aprender?
 
 ![À esquerda, o nível real de um tanque cai em curva e demora o dobro do que o ritmo inicial sugere. À direita, quadruplicar o fio de um pêndulo dobra o tempo de balanço](./imagens/aula.png)

@@ -4,6 +4,8 @@
 
 [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/maxbassoul/engenharia-em-codigo/blob/main/capitulo_12-dividir-para-sustentar/capitulo_12.ipynb) &nbsp; [Ver o notebook](./capitulo_12.ipynb)
 
+<sub>Códigos de uso educacional. [Veja o que é permitido na licença](../LICENSE.md).</sub>
+
 > **Pergunta da aula.** Como prever o comportamento de uma ponte inteira conhecendo apenas o comportamento de um pedacinho dela?
 
 ![À esquerda, a ressonância: com pouco amortecimento, o balanço aumenta dez vezes quando o ritmo do empurrão coincide com o natural. À direita, a tensão na borda de um furo é três vezes a tensão distante](./imagens/aula.png)

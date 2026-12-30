@@ -4,6 +4,8 @@
 
 [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/maxbassoul/engenharia-em-codigo/blob/main/capitulo_06-prova-simbolica/capitulo_06.ipynb) &nbsp; [Ver o notebook](./capitulo_06.ipynb)
 
+<sub>Códigos de uso educacional. [Veja o que é permitido na licença](../LICENSE.md).</sub>
+
 > **Pergunta da aula.** Como ter certeza de que uma fórmula está certa antes de colocar nela o primeiro número?
 
 ![À esquerda, a área de um cercado atinge o máximo onde a inclinação da curva é zero. À direita, o erro de trocar seno de x por x cresce com o ângulo](./imagens/aula.png)

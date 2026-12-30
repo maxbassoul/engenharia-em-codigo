@@ -4,6 +4,8 @@
 
 [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/maxbassoul/engenharia-em-codigo/blob/main/capitulo_01-mapa-da-mina/capitulo_01.ipynb) &nbsp; [Ver o notebook](./capitulo_01.ipynb)
 
+<sub>Códigos de uso educacional. [Veja o que é permitido na licença](../LICENSE.md).</sub>
+
 > **Pergunta da aula.** Como transformar uma situação do mundo real em algo que um computador consegue calcular, sem perder a confiança no resultado?
 
 ![Cinco etapas em sequência: situação real, modelo, matemática, código e verificação, com uma seta que volta ao começo](./imagens/aula.png)

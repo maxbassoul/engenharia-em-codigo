@@ -6,6 +6,8 @@ Repositório de apoio ao livro **Engenharia em Código**, do Prof. Dr. Diego Mar
 
 **Para quem é:** estudantes de engenharia de qualquer habilitação, professores que procuram material pronto para a sala e curiosos que nunca programaram. Não é preciso saber Python para começar. É preciso ter disposição para errar um palpite e descobrir por quê.
 
+**Licença:** códigos de uso educacional. [Veja o que é permitido na licença](./LICENSE.md).
+
 [Como usar](#como-usar) · [Sumário](#sumário) · [Fundamentos didáticos](#fundamentos-didáticos) · [Relação com as DCNs](#relação-com-as-dcns-de-engenharia) · [Para professores](#para-professores)
 
 ## O que há aqui

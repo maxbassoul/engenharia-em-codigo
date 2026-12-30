@@ -4,6 +4,8 @@
 
 [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/maxbassoul/engenharia-em-codigo/blob/main/capitulo_13-calor-e-agua/capitulo_13.ipynb) &nbsp; [Ver o notebook](./capitulo_13.ipynb)
 
+<sub>Códigos de uso educacional. [Veja o que é permitido na licença](../LICENSE.md).</sub>
+
 > **Pergunta da aula.** Por que uma chaleira esfria, um cano estala e uma geladeira gasta mais no verão, se são coisas tão diferentes?
 
 ![À esquerda, acrescentar 5 centímetros de isolante a uma parede reduz o calor de 520 para 110 watts. À direita, o cruzamento da curva da bomba com a do tubo define a vazão](./imagens/aula.png)

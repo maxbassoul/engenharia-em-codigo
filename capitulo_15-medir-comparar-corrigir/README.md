@@ -4,6 +4,8 @@
 
 [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/maxbassoul/engenharia-em-codigo/blob/main/capitulo_15-medir-comparar-corrigir/capitulo_15.ipynb) &nbsp; [Ver o notebook](./capitulo_15.ipynb)
 
+<sub>Códigos de uso educacional. [Veja o que é permitido na licença](../LICENSE.md).</sub>
+
 > **Pergunta da aula.** Por que tentar corrigir um erro com muita pressa quase sempre piora a situação?
 
 ![À esquerda, a malha fechada: alvo, controlador, processo e sensor ligados em círculo. À direita, três ajustes: um deixa erro, outro acerta o alvo e o terceiro balança sem parar](./imagens/aula.png)

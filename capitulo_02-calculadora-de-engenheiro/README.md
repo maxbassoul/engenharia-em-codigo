@@ -4,6 +4,8 @@
 
 [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/maxbassoul/engenharia-em-codigo/blob/main/capitulo_02-calculadora-de-engenheiro/capitulo_02.ipynb) &nbsp; [Ver o notebook](./capitulo_02.ipynb)
 
+<sub>Códigos de uso educacional. [Veja o que é permitido na licença](../LICENSE.md).</sub>
+
 > **Pergunta da aula.** Se o computador nunca se cansa e nunca se distrai, por que ele erra contas simples?
 
 ![À esquerda, os números representáveis ficam mais espaçados à medida que crescem. À direita, a carga de flambagem cai com o quadrado do comprimento da coluna](./imagens/aula.png)

@@ -4,6 +4,8 @@
 
 [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/maxbassoul/engenharia-em-codigo/blob/main/capitulo_14-corrente-e-sinal/capitulo_14.ipynb) &nbsp; [Ver o notebook](./capitulo_14.ipynb)
 
+<sub>Códigos de uso educacional. [Veja o que é permitido na licença](../LICENSE.md).</sub>
+
 > **Pergunta da aula.** Como a mesma eletricidade consegue fazer duas coisas tão diferentes: mover uma máquina e carregar uma mensagem?
 
 ![À esquerda, a carga do capacitor chega a 63% em uma constante de tempo e a 95% em três. À direita, o triângulo de potências mostra o efeito do capacitor na correção](./imagens/aula.png)

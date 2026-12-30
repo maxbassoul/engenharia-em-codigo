@@ -4,6 +4,8 @@
 
 [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/maxbassoul/engenharia-em-codigo/blob/main/capitulo_21-gemeo-digital/capitulo_21.ipynb) &nbsp; [Ver o notebook](./capitulo_21.ipynb)
 
+<sub>Códigos de uso educacional. [Veja o que é permitido na licença](../LICENSE.md).</sub>
+
 > **Pergunta da aula.** Como manter, dentro do computador, uma cópia viva de um equipamento, que erre junto com ele e aprenda com cada medida?
 
 ![À esquerda, o ciclo do gêmeo digital, com medidas indo e previsões voltando. À direita, a fusão do modelo, 100 mais ou menos 2, com o sensor, 105 mais ou menos 1, resulta em 104 mais ou menos 0,9](./imagens/aula.png)

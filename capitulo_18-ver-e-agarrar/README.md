@@ -4,6 +4,8 @@
 
 [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/maxbassoul/engenharia-em-codigo/blob/main/capitulo_18-ver-e-agarrar/capitulo_18.ipynb) &nbsp; [Ver o notebook](./capitulo_18.ipynb)
 
+<sub>Códigos de uso educacional. [Veja o que é permitido na licença](../LICENSE.md).</sub>
+
 > **Pergunta da aula.** Como uma máquina descobre onde está um objeto e como mover o próprio braço para pegá-lo?
 
 ![À esquerda, duas posturas de um braço alcançam o mesmo ponto. À direita, a beirada de um objeto é onde o brilho dos pixels muda de repente](./imagens/aula.png)

@@ -4,6 +4,8 @@
 
 [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/maxbassoul/engenharia-em-codigo/blob/main/capitulo_08-codigo-confiavel/capitulo_08.ipynb) &nbsp; [Ver o notebook](./capitulo_08.ipynb)
 
+<sub>Códigos de uso educacional. [Veja o que é permitido na licença](../LICENSE.md).</sub>
+
 > **Pergunta da aula.** O que separa um programa que funciona hoje, na sua máquina, de um programa a que se pode confiar uma fábrica?
 
 ![À esquerda, a chance de encontrar uma falha cresce com o número de testes e é pequena para falhas raras. À direita, cinco camadas de confiança: contrato, teste, histórico, autenticação e configuração](./imagens/aula.png)

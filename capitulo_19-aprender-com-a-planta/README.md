@@ -4,6 +4,8 @@
 
 [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/maxbassoul/engenharia-em-codigo/blob/main/capitulo_19-aprender-com-a-planta/capitulo_19.ipynb) &nbsp; [Ver o notebook](./capitulo_19.ipynb)
 
+<sub>Códigos de uso educacional. [Veja o que é permitido na licença](../LICENSE.md).</sub>
+
 > **Pergunta da aula.** O que significa dizer que uma máquina "aprendeu", e quando se deve acreditar nela?
 
 ![À esquerda, a curva logística transforma nota em chance. À direita, em mil máquinas com dez defeitos, os cinquenta alarmes falsos superam os verdadeiros](./imagens/aula.png)

@@ -4,6 +4,8 @@
 
 [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/maxbassoul/engenharia-em-codigo/blob/main/capitulo_10-o-melhor-possivel/capitulo_10.ipynb) &nbsp; [Ver o notebook](./capitulo_10.ipynb)
 
+<sub>Códigos de uso educacional. [Veja o que é permitido na licença](../LICENSE.md).</sub>
+
 > **Pergunta da aula.** Quando existem milhões de alternativas, como encontrar a melhor sem examinar todas?
 
 ![À esquerda, a região de planos possíveis tem o melhor plano em um canto, com 20 mesas e 60 cadeiras. À direita, o passo da descida do gradiente define se ela é lenta, boa ou se foge](./imagens/aula.png)

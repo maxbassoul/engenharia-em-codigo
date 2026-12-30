@@ -4,6 +4,8 @@
 
 [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/maxbassoul/engenharia-em-codigo/blob/main/capitulo_05-vetores-e-graficos/capitulo_05.ipynb) &nbsp; [Ver o notebook](./capitulo_05.ipynb)
 
+<sub>Códigos de uso educacional. [Veja o que é permitido na licença](../LICENSE.md).</sub>
+
 > **Pergunta da aula.** Por que um desenho bem feito mostra em um segundo o que uma tabela esconde por horas?
 
 ![À esquerda, amostras de um som de 900 hertz parecem um som de 100 hertz. À direita, as barras 50 e 52 parecem ter razão 3 quando o eixo começa em 49](./imagens/aula.png)

@@ -4,6 +4,8 @@
 
 [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/maxbassoul/engenharia-em-codigo/blob/main/capitulo_16-fabrica-que-conversa/capitulo_16.ipynb) &nbsp; [Ver o notebook](./capitulo_16.ipynb)
 
+<sub>Códigos de uso educacional. [Veja o que é permitido na licença](../LICENSE.md).</sub>
+
 > **Pergunta da aula.** Como máquinas de fabricantes e épocas diferentes trabalham juntas sem se atropelar?
 
 ![À esquerda, o ciclo do controlador: ler entradas, decidir, escrever saídas e comunicar. À direita, o tempo planejado diminui com paradas, lentidão e refugo até 84,6%](./imagens/aula.png)

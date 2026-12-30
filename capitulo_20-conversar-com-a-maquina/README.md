@@ -4,6 +4,8 @@
 
 [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/maxbassoul/engenharia-em-codigo/blob/main/capitulo_20-conversar-com-a-maquina/capitulo_20.ipynb) &nbsp; [Ver o notebook](./capitulo_20.ipynb)
 
+<sub>Códigos de uso educacional. [Veja o que é permitido na licença](../LICENSE.md).</sub>
+
 > **Pergunta da aula.** Uma máquina que escreve tão bem entende o que diz? E o que devemos permitir que ela faça?
 
 ![À esquerda, a temperatura muda a distribuição de chances entre as palavras. À direita, a chance de uma sequência inteira dar certo cai com o número de passos](./imagens/aula.png)
