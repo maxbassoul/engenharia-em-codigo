@@ -55,6 +55,10 @@ Quando essa regra é violada, o sinal não some. Ele **aparece disfarçado**. Um
 
 Joseph Fourier mostrou, ao estudar o calor, que sinais complicados podem ser escritos como somas de ondas simples. A transformada de Fourier faz o caminho inverso e descobre quais ondas compõem o sinal. Para cada frequência, ela "sobrepõe" uma onda de teste ao sinal: se combinam, a soma é grande. Se não, os acertos e erros se cancelam.
 
+![Uma onda torta é a soma de uma onda lenta e forte com uma rápida e fraca. A transformada separa as duas e mostra uma barra para cada uma](./imagens/soma-de-ondas.png)
+
+No desenho, a curva de cima é a soma das duas de baixo. À direita, cada onda virou uma barra: a posição diz a rapidez, e a altura, a força.
+
 Há um limite de nitidez: com $`T`$ segundos de gravação, só dá para distinguir frequências separadas por pelo menos
 
 ```math

@@ -68,6 +68,10 @@ Um motor recebe calor de uma fonte quente, transforma parte em trabalho e entreg
 
 Entre 600 K e 300 K, no máximo 50%. Nenhum projeto supera isso, e os reais ficam abaixo. Promessa de rendimento maior que o de Carnot é erro ou fraude.
 
+![De 100 partes de calor que saem da fonte a 600 kelvin, 50 viram movimento e 50 vão para o ambiente a 300 kelvin](./imagens/caminho-do-calor.png)
+
+O desenho mostra o motor perfeito entre 600 K e 300 K. A largura de cada faixa é a quantidade de energia.
+
 ### 4. Contracorrente: conversar com quem está no mesmo nível
 
 Imagine duas filas trocando calor. Se andam no mesmo sentido, a diferença de temperatura começa enorme e logo se esgota, com as duas no meio-termo. Em sentidos opostos, cada trecho encontra um parceiro um pouco mais frio, e a troca continua até o fim. Pinguins e patos fazem isso nas pernas: o sangue que desce aquece o que sobe, e pouco calor se perde no gelo.

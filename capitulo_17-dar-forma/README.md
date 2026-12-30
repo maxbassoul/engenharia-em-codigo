@@ -70,6 +70,10 @@ V - A + F = 2 - 2g
 
 Uma rosca dá zero. É notável: contando peças, sem ver a figura, o computador sabe que a chapa tem um furo. E, se alguma aresta pertence a um só triângulo, a casca está aberta, e a impressora 3D não saberia o que preencher.
 
+![Na casca fechada, cada aresta costura dois triângulos. Na aberta, uma aresta tem só um. Um dado tem zero furo, uma rosquinha tem um e uma xícara tem um](./imagens/casca-e-furos.png)
+
+No desenho, a xícara e a rosquinha têm um furo cada. O da xícara é o da asa, porque o lugar do café não atravessa.
+
 ### 5. O morro que tapa o buraco
 
 Para que a terra retirada seja igual à colocada, a altura do platô deve ser a **média** das alturas, a **cota de equilíbrio**. A média é justamente o valor em que as sobras compensam as faltas. Quem erra a cota paga por caminhões. Convém lembrar que terra solta ocupa mais espaço que terra compactada, o chamado empolamento.

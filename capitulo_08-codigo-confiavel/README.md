@@ -61,6 +61,10 @@ Uma função *hash* transforma qualquer texto em um código de tamanho fixo. Mud
 
 Se cada registro inclui a impressão digital do anterior, os registros formam uma corrente. Alterar o terceiro invalida o quarto, o quinto e todos os seguintes. Nada impede a adulteração, mas ela **deixa marcas**.
 
+![Duas versões encadeadas. No histórico verdadeiro, a digital da versão 1 é igual à anotada na versão 2. Quando alguém altera a versão 1, as duas ficam diferentes](./imagens/corrente-de-digitais.png)
+
+No desenho de baixo, alguém trocou 150 por 190. A digital da versão 1 mudou, e a versão 2 continua com a antiga anotada.
+
 ### 4. Lacre com segredo
 
 O *hash* sozinho mostra que o texto mudou, porém qualquer um sabe calculá-lo. Para provar a **origem**, mistura-se ao texto uma chave que só os dois lados conhecem. Esse é o HMAC. Quem não tem a chave não consegue produzir o lacre certo, mesmo lendo todas as mensagens. Na hora de conferir, a comparação deve gastar sempre o mesmo tempo. Se parasse na primeira letra errada, um invasor mediria essa diferença e descobriria o lacre aos poucos, no chamado **ataque de temporização**.

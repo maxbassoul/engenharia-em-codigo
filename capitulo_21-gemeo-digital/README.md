@@ -37,6 +37,10 @@ Este capítulo reúne o que veio antes: o balanço do capítulo 1, os passos num
 
 O projeto descreve um tanque genérico. O tanque real tem sujeira, folga e desgaste. Calibrar é girar os botões do modelo até que a curva calculada passe pelos pontos medidos, minimizando a soma dos **quadrados** das diferenças. O quadrado evita que erros positivos e negativos se cancelem e castiga mais os grandes. É o método dos **mínimos quadrados**, e a soma que se quer diminuir se chama **função objetivo**.
 
+![Fluxograma da calibração. Um palpite vai ao modelo, a curva é comparada com as medidas e, enquanto o erro puder cair, o programa muda k e Q um pouco e repete](./imagens/busca-dos-numeros.png)
+
+O fluxograma mostra a busca. No desenho, $`k`$ representa o furo, e $`Q`$, a vazão da bomba.
+
 Mas nem todo ensaio ensina. Se o tanque está parado em equilíbrio, com entrada igual à saída, uma bomba forte com furo grande explica os dados tão bem quanto uma bomba fraca com furo pequeno. Só se descobre a **razão** entre eles. É como saber que duas pessoas têm juntas 50 anos: falta uma equação. Para aprender sobre um sistema, é preciso **perturbá-lo**.
 
 ### 2. Duas opiniões, uma decisão

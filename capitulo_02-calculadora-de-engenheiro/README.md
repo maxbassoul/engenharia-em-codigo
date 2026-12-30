@@ -57,6 +57,10 @@ São uns 16 algarismos confiáveis. Parece muito, e em geral é. Mas some 1 a de
 
 Quer saber o peso do gato? Suba na balança com ele e depois sem ele. Se a balança mede até 100 g, o gato sai com erro de 100 g ou mais, o que é aceitável para um gato e inútil para um passarinho. Subtrair dois números grandes e quase iguais joga fora os algarismos bons e deixa os duvidosos. O remédio é **reescrever a fórmula** para evitar a subtração, sem mudar o que ela significa.
 
+![Subtração de 1,234 menos 1,233, algarismo por algarismo. Os três primeiros são iguais e se apagam. Só sobra o último, que já vinha arredondado](./imagens/subtracao-perigosa.png)
+
+No desenho, os algarismos azuis são iguais e se apagam. O laranja, que já vinha arredondado, é tudo o que sobra.
+
 ### 4. Fórmulas que ensinam proporções
 
 Uma fórmula vale menos pelo número que devolve do que pela relação que revela. A carga que faz uma coluna **esbelta**, alta e fina, escapar para o lado é a **carga crítica de flambagem**, deduzida por Euler. Ela depende do comprimento $`H`$ assim:

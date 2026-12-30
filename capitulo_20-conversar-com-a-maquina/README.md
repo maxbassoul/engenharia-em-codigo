@@ -83,6 +83,10 @@ Faça a analogia com um estagiário brilhante em seu primeiro dia. Você aprovei
 
 E a aprovação precisa valer para **aquela** proposta, por pouco tempo e uma única vez. Assinar um cheque em branco não é supervisionar.
 
+![Fluxograma. A IA propõe, a pessoa aprova e a proposta ganha lacre e hora. A portaria pergunta se o lacre confere, se está no prazo, se é a primeira vez e se está nos limites. Uma única resposta negativa leva à recusa](./imagens/portaria.png)
+
+O fluxograma junta tudo. Basta um "não" para a ordem ser recusada, e a IA não tem caminho direto até "Executa".
+
 ## Onde isso se usa na prática
 
 - **Assistência técnica:** consulta a manuais com citação da página.

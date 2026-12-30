@@ -20,7 +20,7 @@ Cada capítulo tem a sua pasta, com três coisas:
 |:--|:--|:--|
 | `README.md` | **A aula.** Contexto, conceitos, fórmulas explicadas, aplicações, erros comuns e perguntas | Antes do notebook |
 | `capitulo_XX.ipynb` | **A prática.** Problemas resolvidos em código comentado, linha por linha | Depois da aula |
-| `imagens/` | A figura da aula | Durante a leitura |
+| `imagens/` | As figuras da aula | Durante a leitura |
 
 A aula **não repete** o notebook nem o livro. Ela usa outros exemplos e outras histórias para chegar às mesmas ideias, porque um conceito só está aprendido quando você o reconhece fora do lugar em que o viu pela primeira vez.
 
@@ -207,7 +207,7 @@ engenharia-em-codigo/
 ├── README.md
 ├── requirements.txt
 ├── imagens/                     figuras desta página
-├── ferramentas/gerar_figuras.py código que desenha todas as figuras
+├── ferramentas/gerar_figuras.py código que desenha os gráficos das aulas
 ├── capitulo_01-mapa-da-mina/
 ├── capitulo_02-calculadora-de-engenheiro/
 ├── capitulo_03-decidir-repetir-nomear/
@@ -232,7 +232,7 @@ engenharia-em-codigo/
 └── respostas/                   códigos das respostas do livro
 ```
 
-As figuras são geradas por código. Para refazê-las: `python ferramentas/gerar_figuras.py`.
+Os gráficos das aulas são gerados por código. Para refazê-los: `python ferramentas/gerar_figuras.py`. A capa e sete desenhos explicativos (nas aulas dos capítulos 2, 5, 8, 13, 17, 20 e 21) são os mesmos do livro e já vêm prontos, em `imagens/`.
 
 ## Aviso de uso responsável
 

@@ -1,6 +1,7 @@
 """Gera as figuras das aulas deste repositório.
 
-A capa (imagens/capa.png) é a do livro e não é gerada aqui.
+A capa (imagens/capa.png) e sete desenhos explicativos, nas pastas dos
+capítulos 2, 5, 8, 13, 17, 20 e 21, são os do livro e não são gerados aqui.
 
 Uso, a partir da raiz do repositório:  python ferramentas/gerar_figuras.py
 Precisa de numpy e matplotlib. Todos os dados são calculados aqui mesmo;
